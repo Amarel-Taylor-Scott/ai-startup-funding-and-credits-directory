@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.amarel-taylor-scott/ai-startup-funding-and-credits-directory",
+  "description": "Zero-credential static directory of 20 verified official startup credit and funding programs, 31 community-maintained free-tier lists, and 34 live keyless Grants.gov opportunities, plus formula-safe catalog.csv export. Verify live eligibility, credit caps, and deadlines on each official program page.",
+  "version": "2.0.0",
+  "repository": {
+    "url": "https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory",
+    "source": "github"
+  },
+  "websiteUrl": "https://teleionlabs.com/",
+  "packages": [],
+  "_meta": {
+    "com.teleionlabs/directory": {
+      "dataAccess": "static_raw_github_no_credentials",
+      "indexJsonUrl": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/index.json",
+      "catalogCsvUrl": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/catalog.csv",
+      "llmsTxtUrl": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/llms.txt",
+      "counts": {
+        "official_programs": 20,
+        "community_lists": 31,
+        "posted_federal_grants": 34
+      },
+      "links": {
+        "benchmarks": "https://benchmarks.teleionlabs.com/portfolio/",
+        "playgrounds": "https://amarel-taylor-scott.github.io/playgrounds/"
+      },
+      "disclaimer": "Verify live eligibility, credit caps, and deadlines on each official program page."
+    }
+  }
+}

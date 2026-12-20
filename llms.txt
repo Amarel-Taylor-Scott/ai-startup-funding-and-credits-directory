@@ -1,0 +1,21 @@
+# AI Startup Funding, Cloud Credits, Grants & Free Tiers Directory
+
+> Machine-readable, zero-credential index of 20 verified official startup credit and funding programs, 31 community-maintained GitHub free-tier lists, and 34 live keyless Grants.gov opportunities (snapshot updated 2026-12-20).
+
+Disclaimer: No fabricated dollar amounts, credit caps, or deadlines. Always verify live eligibility, credit caps, and deadlines on each official program page before applying or citing.
+
+## Machine-Readable Data
+- [index.json (raw)](https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/index.json): Structured JSON catalog containing 20 verified official credit/funding programs, 31 community lists with SPDX license IDs, and 34 live keyless Grants.gov opportunities.
+- [catalog.csv (raw)](https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/catalog.csv): Formula-safe flat CSV export with neutralized spreadsheet prefixes.
+- [server.json (raw)](https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/server.json): Model Context Protocol registry metadata descriptor pointing agents to this static dataset.
+- [config/directory_grid.json](https://raw.githubusercontent.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/main/config/directory_grid.json): Declarative configuration grid governing official program URLs, query terms, rate limits, and CSV formula prefixes.
+
+## Documentation & Companion Skills
+- [README.md](https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/blob/main/README.md): Human-readable tables for official programs, Grants.gov results, and community repositories.
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory/blob/main/SKILL.md): Agent skill instructions for offline querying and reproducible refreshes.
+- [startup-credits-and-application-skills](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills): Companion workflow skills for preparing cited applications after opportunity discovery.
+
+## Teleion Labs Network
+- [Teleion Labs](https://teleionlabs.com/): Research and open infrastructure hub.
+- [Portfolio Benchmarks](https://benchmarks.teleionlabs.com/portfolio/): Public benchmark and evaluation portfolio.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Zero-install browser playgrounds and interactive demos.
