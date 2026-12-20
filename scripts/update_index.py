@@ -42,6 +42,8 @@ def build_index(root: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
     desc_cap = _param(grid, "max_description_chars")
     timeout_s = _param(grid, "http_timeout_seconds")
     indent = _param(grid, "json_indent_spaces")
+    min_stars = _param(grid, "min_stars") if "min_stars" in grid.get("parameters", {}) else 0
+    deny_terms = [str(x).lower() for x in grid.get("deny_substrings", [])]
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     official = list(grid.get("official_programs", []))
@@ -57,6 +59,12 @@ def build_index(root: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         for it in items:
             fn = str(it.get("full_name") or "").strip()
             if not fn or fn in repos_map:
+                continue
+            stars = int(it.get("stargazers_count") or 0)
+            if stars < min_stars:
+                continue
+            low_blob = f"{fn} {it.get('description') or ''}".lower()
+            if any(term in low_blob for term in deny_terms):
                 continue
             repos_map[fn] = {
                 "repo": fn,

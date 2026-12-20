@@ -6,8 +6,10 @@
     "per_query_limit": { "type": "integer_range", "low": 3, "active": 10, "high": 30 },
     "max_description_chars": { "type": "integer_range", "low": 60, "active": 200, "high": 500 },
     "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
-    "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 }
+    "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
+    "min_stars": { "type": "integer_range", "low": 0, "active": 15, "high": 10000 }
   },
+  "deny_substrings": ["minecraft", "boiler-room", "repomind", "jobhunter", "issue-triage", "pr-reviewer"],
   "official_programs": [
     { "name": "Cloudflare for Startups", "category": "cloud_credits", "url": "https://www.cloudflare.com/forstartups/", "note": "Verify current credit tier, eligibility, and terms directly on official page" },
     { "name": "AWS Activate", "category": "cloud_credits", "url": "https://aws.amazon.com/activate/", "note": "Startup cloud credits (Founders & Portfolio tiers); confirm live terms" },
