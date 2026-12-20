@@ -1,34 +1,55 @@
 {
-  "schema_id": "universal.directory_updater_grid.v1",
-  "generation": 1,
-  "active_cell_id": "funding_credits_daily_v1",
+  "schema_id": "universal.directory_updater_grid.v2",
+  "generation": 2,
+  "active_cell_id": "funding_credits_grants_daily_v2",
   "parameters": {
     "per_query_limit": { "type": "integer_range", "low": 3, "active": 10, "high": 30 },
     "max_description_chars": { "type": "integer_range", "low": 60, "active": 200, "high": 500 },
     "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
+    "request_delay_seconds": { "type": "float_range", "low": 0.25, "active": 2.5, "high": 10.0 },
+    "grants_gov_rows_per_query": { "type": "integer_range", "low": 1, "active": 5, "high": 25 },
+    "max_grants_title_chars": { "type": "integer_range", "low": 40, "active": 160, "high": 300 },
     "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
-    "min_stars": { "type": "integer_range", "low": 0, "active": 15, "high": 10000 }
+    "min_stars": { "type": "integer_range", "low": 0, "active": 15, "high": 10000 },
+    "csv_formula_prefixes": {
+      "type": "choice",
+      "values": [["=", "+", "-", "@", "\t", "\r"]],
+      "active": ["=", "+", "-", "@", "\t", "\r"]
+    }
   },
   "deny_substrings": ["minecraft", "boiler-room", "repomind", "jobhunter", "issue-triage", "pr-reviewer"],
   "official_programs": [
-    { "name": "Cloudflare for Startups", "category": "cloud_credits", "url": "https://www.cloudflare.com/forstartups/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Verify current credit tier, eligibility, and terms directly on official page" },
-    { "name": "AWS Activate", "category": "cloud_credits", "url": "https://aws.amazon.com/activate/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Startup cloud credits (Founders & Portfolio tiers); confirm live terms" },
-    { "name": "Google for Startups Cloud Program", "category": "cloud_credits", "url": "https://cloud.google.com/startup", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Verify live AI/cloud credit tiers and eligibility on official page" },
-    { "name": "Microsoft for Startups Founders Hub", "category": "cloud_credits", "url": "https://www.microsoft.com/en-us/startups", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Azure and AI tools startup benefits; verify live eligibility" },
-    { "name": "NVIDIA Inception", "category": "ai_startup_program", "url": "https://www.nvidia.com/en-us/startups/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Free virtual accelerator program for AI/data-science startups" },
-    { "name": "Claude for Startups (Anthropic)", "category": "ai_api_credits", "url": "https://claude.com/programs/startups", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "note": "Verified official program page (redirected from anthropic.com/startups); check partner terms" },
-    { "name": "OpenAI Developer & Startup API Platform", "category": "ai_api_credits", "url": "https://developers.openai.com/", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "note": "Check current accelerator/VC partner credit programs and API docs" },
-    { "name": "Y Combinator", "category": "accelerator_funding", "url": "https://www.ycombinator.com/apply", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "note": "Equity accelerator (standard deal takes equity); check current batch deadline" },
-    { "name": "Techstars", "category": "accelerator_funding", "url": "https://www.techstars.com/accelerators", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "note": "Equity accelerator cohorts; verify location/remote terms" },
-    { "name": "Antler", "category": "accelerator_funding", "url": "https://www.antler.co/", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "note": "Equity pre-seed residency and venture funding" },
-    { "name": "NSF SBIR / STTR (America's Seed Fund)", "category": "non_dilutive_grants", "url": "https://seedfund.nsf.gov/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "US non-dilutive R&D grant program; verify eligibility & solicitation windows" },
-    { "name": "SBIR.gov Federal Grants Directory", "category": "non_dilutive_grants", "url": "https://www.sbir.gov/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Official federal non-dilutive grant portal" },
-    { "name": "GitHub Education & Open Source Benefits", "category": "free_tiers", "url": "https://education.github.com/pack", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Official GitHub Education pack; see also GitHub Sponsors separately for donations" },
-    { "name": "Hugging Face Pricing & Community Tiers", "category": "free_tiers", "url": "https://huggingface.co/pricing", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "note": "Verified official pricing/tier page; check current community GPU grants" }
+    { "name": "Cloudflare for Startups", "category": "cloud_credits", "url": "https://www.cloudflare.com/forstartups/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Verify current credit tier, eligibility, and terms directly on official page" },
+    { "name": "AWS Activate", "category": "cloud_credits", "url": "https://aws.amazon.com/activate/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Startup cloud credits (Founders & Portfolio tiers); confirm live terms" },
+    { "name": "Google for Startups Cloud Program", "category": "cloud_credits", "url": "https://cloud.google.com/startup", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Verify live AI/cloud credit tiers and eligibility on official page" },
+    { "name": "Microsoft for Startups Founders Hub", "category": "cloud_credits", "url": "https://www.microsoft.com/en-us/startups", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Azure and AI tools startup benefits; verify live eligibility" },
+    { "name": "DigitalOcean Startups", "category": "cloud_credits", "url": "https://www.digitalocean.com/startups", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Canonical startups portal (redirected from /hatch); confirm live credit rules" },
+    { "name": "Modal for Startups", "category": "gpu_credits", "url": "https://modal.com/startups", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Serverless GPU compute startup credits; verify live eligibility directly" },
+    { "name": "Supabase Partners", "category": "cloud_credits", "url": "https://supabase.com/partners", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Ecosystem partner program; check active startup and open-source terms" },
+    { "name": "NVIDIA Inception", "category": "ai_startup_program", "url": "https://www.nvidia.com/en-us/startups/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Free virtual accelerator program for AI/data-science startups" },
+    { "name": "Claude for Startups (Anthropic)", "category": "ai_api_credits", "url": "https://claude.com/programs/startups", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Verified official program page (redirected from anthropic.com/startups); check partner terms" },
+    { "name": "OpenAI Developer & Startup API Platform", "category": "ai_api_credits", "url": "https://developers.openai.com/", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Check current accelerator/VC partner credit programs and API docs" },
+    { "name": "Y Combinator", "category": "accelerator_funding", "url": "https://www.ycombinator.com/apply", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Equity accelerator (standard deal takes equity); check current batch deadline" },
+    { "name": "Techstars", "category": "accelerator_funding", "url": "https://www.techstars.com/accelerators", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Equity accelerator cohorts; verify location/remote terms" },
+    { "name": "Antler", "category": "accelerator_funding", "url": "https://www.antler.co/", "bootstrapped_no_vc_required": false, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Equity pre-seed residency and venture funding" },
+    { "name": "NSF SBIR / STTR (America's Seed Fund)", "category": "non_dilutive_grants", "url": "https://seedfund.nsf.gov/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "US non-dilutive R&D grant program; verify eligibility & solicitation windows" },
+    { "name": "SBIR.gov Federal Grants Directory", "category": "non_dilutive_grants", "url": "https://www.sbir.gov/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Official federal non-dilutive grant portal" },
+    { "name": "Grants.gov Official Opportunity Search", "category": "non_dilutive_grants", "url": "https://www.grants.gov/search-grants", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Keyless federal opportunity database queried via api.grants.gov/v1/api/search2" },
+    { "name": "Vercel Open Source Program", "category": "open_source_credits", "url": "https://vercel.com/open-source-program", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Hosting credits for qualifying public open-source projects" },
+    { "name": "Sentry for Open Source", "category": "open_source_credits", "url": "https://sentry.io/for/open-source/", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Error monitoring tier for qualifying public open-source repositories" },
+    { "name": "GitHub Education & Open Source Benefits", "category": "free_tiers", "url": "https://education.github.com/pack", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Official GitHub Education pack; see also GitHub Sponsors separately for donations" },
+    { "name": "Hugging Face Pricing & Community Tiers", "category": "free_tiers", "url": "https://huggingface.co/pricing", "bootstrapped_no_vc_required": true, "verified_date": "2026-12-20", "terms_last_checked": "2026-12-20", "expires_on": null, "note": "Verified official pricing/tier page; check current community GPU grants" }
   ],
   "github_queries": [
-    "awesome startup credits OR free for dev",
-    "awesome ai grants OR startup funding",
-    "free llm api tiers github"
+    "free-for-dev",
+    "startup credits",
+    "free llm api",
+    "grants gov mcp"
+  ],
+  "grants_gov_queries": [
+    "artificial intelligence",
+    "machine learning",
+    "open source software",
+    "cybersecurity"
   ]
 }

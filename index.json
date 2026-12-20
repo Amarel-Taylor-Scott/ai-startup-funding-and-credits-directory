@@ -1,10 +1,11 @@
 {
-  "schema_id": "universal.public_funding_credits_index.v1",
+  "schema_id": "universal.public_funding_credits_index.v2",
   "repo": "Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory",
-  "updated_at": "2026-12-20T02:46:50.519456+00:00",
+  "updated_at": "2026-12-20T04:55:03.490450+00:00",
   "disclaimer": "Verify live eligibility, credit caps, and deadlines on each official program page.",
-  "official_programs_count": 14,
-  "community_lists_count": 3,
+  "official_programs_count": 20,
+  "community_lists_count": 31,
+  "posted_federal_grants_count": 17,
   "fetch_errors": [],
   "official_programs": [
     {
@@ -13,6 +14,8 @@
       "url": "https://www.cloudflare.com/forstartups/",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Verify current credit tier, eligibility, and terms directly on official page"
     },
     {
@@ -21,6 +24,8 @@
       "url": "https://aws.amazon.com/activate/",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Startup cloud credits (Founders & Portfolio tiers); confirm live terms"
     },
     {
@@ -29,6 +34,8 @@
       "url": "https://cloud.google.com/startup",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Verify live AI/cloud credit tiers and eligibility on official page"
     },
     {
@@ -37,7 +44,39 @@
       "url": "https://www.microsoft.com/en-us/startups",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Azure and AI tools startup benefits; verify live eligibility"
+    },
+    {
+      "name": "DigitalOcean Startups",
+      "category": "cloud_credits",
+      "url": "https://www.digitalocean.com/startups",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Canonical startups portal (redirected from /hatch); confirm live credit rules"
+    },
+    {
+      "name": "Modal for Startups",
+      "category": "gpu_credits",
+      "url": "https://modal.com/startups",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Serverless GPU compute startup credits; verify live eligibility directly"
+    },
+    {
+      "name": "Supabase Partners",
+      "category": "cloud_credits",
+      "url": "https://supabase.com/partners",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Ecosystem partner program; check active startup and open-source terms"
     },
     {
       "name": "NVIDIA Inception",
@@ -45,6 +84,8 @@
       "url": "https://www.nvidia.com/en-us/startups/",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Free virtual accelerator program for AI/data-science startups"
     },
     {
@@ -53,6 +94,8 @@
       "url": "https://claude.com/programs/startups",
       "bootstrapped_no_vc_required": false,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Verified official program page (redirected from anthropic.com/startups); check partner terms"
     },
     {
@@ -61,31 +104,39 @@
       "url": "https://developers.openai.com/",
       "bootstrapped_no_vc_required": false,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Check current accelerator/VC partner credit programs and API docs"
     },
     {
       "name": "Y Combinator",
       "category": "accelerator_funding",
       "url": "https://www.ycombinator.com/apply",
-      "bootstrapped_no_vc_required": true,
+      "bootstrapped_no_vc_required": false,
       "verified_date": "2026-12-20",
-      "note": "Check current batch deadline and official terms"
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Equity accelerator (standard deal takes equity); check current batch deadline"
     },
     {
       "name": "Techstars",
       "category": "accelerator_funding",
       "url": "https://www.techstars.com/accelerators",
-      "bootstrapped_no_vc_required": true,
+      "bootstrapped_no_vc_required": false,
       "verified_date": "2026-12-20",
-      "note": "Global accelerator cohorts; verify location/remote terms"
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Equity accelerator cohorts; verify location/remote terms"
     },
     {
       "name": "Antler",
       "category": "accelerator_funding",
       "url": "https://www.antler.co/",
-      "bootstrapped_no_vc_required": true,
+      "bootstrapped_no_vc_required": false,
       "verified_date": "2026-12-20",
-      "note": "Day-zero startup residency and pre-seed funding"
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Equity pre-seed residency and venture funding"
     },
     {
       "name": "NSF SBIR / STTR (America's Seed Fund)",
@@ -93,6 +144,8 @@
       "url": "https://seedfund.nsf.gov/",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "US non-dilutive R&D grant program; verify eligibility & solicitation windows"
     },
     {
@@ -101,15 +154,49 @@
       "url": "https://www.sbir.gov/",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Official federal non-dilutive grant portal"
     },
     {
-      "name": "GitHub Open Source & Education Benefits",
-      "category": "free_tiers",
-      "url": "https://github.com/sponsors",
+      "name": "Grants.gov Official Opportunity Search",
+      "category": "non_dilutive_grants",
+      "url": "https://www.grants.gov/search-grants",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
-      "note": "Check official open-source, maintainer, and student/education programs"
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Keyless federal opportunity database queried via api.grants.gov/v1/api/search2"
+    },
+    {
+      "name": "Vercel Open Source Program",
+      "category": "open_source_credits",
+      "url": "https://vercel.com/open-source-program",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Hosting credits for qualifying public open-source projects"
+    },
+    {
+      "name": "Sentry for Open Source",
+      "category": "open_source_credits",
+      "url": "https://sentry.io/for/open-source/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Error monitoring tier for qualifying public open-source repositories"
+    },
+    {
+      "name": "GitHub Education & Open Source Benefits",
+      "category": "free_tiers",
+      "url": "https://education.github.com/pack",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
+      "note": "Official GitHub Education pack; see also GitHub Sponsors separately for donations"
     },
     {
       "name": "Hugging Face Pricing & Community Tiers",
@@ -117,33 +204,544 @@
       "url": "https://huggingface.co/pricing",
       "bootstrapped_no_vc_required": true,
       "verified_date": "2026-12-20",
+      "terms_last_checked": "2026-12-20",
+      "expires_on": null,
       "note": "Verified official pricing/tier page; check current community GPU grants"
     }
   ],
   "community_lists": [
     {
-      "repo": "pegaltier/awesome-utils-dev",
-      "url": "https://github.com/pegaltier/awesome-utils-dev",
-      "stars": 311,
-      "pushed_at": "2026-12-18",
-      "description": "\ud83d\udcd4 \ud83d\udcda A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
-      "verified_date": "2026-12-20"
-    },
-    {
-      "repo": "nowork-studio/awesome-ai-startups",
-      "url": "https://github.com/nowork-studio/awesome-ai-startups",
-      "stars": 242,
+      "repo": "ripienaar/free-for-dev",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "stars": 146077,
+      "spdx_id": "unknown",
       "pushed_at": "2026-12-19",
-      "description": "A curated list of indie-built AI startups - bootstrapped, pre-seed, and angel-funded products only.",
-      "verified_date": "2026-12-20"
+      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
     },
     {
-      "repo": "vinitshahdeo/awesome-ai-startups-hiring",
-      "url": "https://github.com/vinitshahdeo/awesome-ai-startups-hiring",
-      "stars": 96,
-      "pushed_at": "2026-11-18",
-      "description": "Discover a curated list of 200+ well-funded AI startups actively hiring software engineers in 2026. Explore funding data, categories, and interview prep guides.",
-      "verified_date": "2026-12-20"
+      "repo": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "stars": 89200,
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-12-18",
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "mnfst/awesome-free-llm-apis",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "stars": 15525,
+      "spdx_id": "CC0-1.0",
+      "pushed_at": "2026-12-19",
+      "description": "List of Permanent Free LLM APIs  (API Keys)",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "is-a-dev/register",
+      "url": "https://github.com/is-a-dev/register",
+      "stars": 12185,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-20",
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "open-free-llm-api/awesome-freellm-apis",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "stars": 6887,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-19",
+      "description": "134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "Arthur-Ficial/apfel",
+      "url": "https://github.com/Arthur-Ficial/apfel",
+      "stars": 6673,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-13",
+      "description": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat - all on-device via Apple Intelligence. No API keys, no cloud, no downloads.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "jixserver/free-for-dev",
+      "url": "https://github.com/jixserver/free-for-dev",
+      "stars": 5716,
+      "spdx_id": "unknown",
+      "pushed_at": "2024-08-15",
+      "description": " A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev ",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "stars": 4060,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-20",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
+      "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "stars": 3557,
+      "spdx_id": "unknown",
+      "pushed_at": "2026-12-19",
+      "description": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to ",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "intentfreedomain/FreeDomain",
+      "url": "https://github.com/intentfreedomain/FreeDomain",
+      "stars": 3184,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-11-12",
+      "description": "A Free Domain For Everyone.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "dakshshah96/awesome-startup-credits",
+      "url": "https://github.com/dakshshah96/awesome-startup-credits",
+      "stars": 2989,
+      "spdx_id": "unknown",
+      "pushed_at": "2024-08-10",
+      "description": "\u2728 A collection of awesome companies offering free/discounted plans for eligible startups",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "open-domains/register",
+      "url": "https://github.com/open-domains/register",
+      "stars": 2616,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-07-31",
+      "description": "Free subdomains for personal sites, open-source projects, and more.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "theJayTea/WritingTools",
+      "url": "https://github.com/theJayTea/WritingTools",
+      "stars": 2581,
+      "spdx_id": "GPL-3.0",
+      "pushed_at": "2026-08-19",
+      "description": "The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "zebbern/no-cost-ai",
+      "url": "https://github.com/zebbern/no-cost-ai",
+      "stars": 2496,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-09-21",
+      "description": "80+ free AI services for chat, image, video, voice & APIs (may sometimes include access to lead gen ai models for free)",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "jwadow/kiro-gateway",
+      "url": "https://github.com/jwadow/kiro-gateway",
+      "stars": 2369,
+      "spdx_id": "AGPL-3.0",
+      "pushed_at": "2026-05-18",
+      "description": "\ud83d\udc7b Proxy API gateway for Kiro IDE & CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any client.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "travisvn/openai-edge-tts",
+      "url": "https://github.com/travisvn/openai-edge-tts",
+      "stars": 2198,
+      "spdx_id": "GPL-3.0",
+      "pushed_at": "2025-07-01",
+      "description": "Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "wdhdev/free-for-life",
+      "url": "https://github.com/wdhdev/free-for-life",
+      "stars": 1832,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-13",
+      "description": "A huge list of great stuff you can get for free!",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "tvvocold/free-for-dev-zh",
+      "url": "https://github.com/tvvocold/free-for-dev-zh",
+      "stars": 1719,
+      "spdx_id": "unknown",
+      "pushed_at": "2024-04-18",
+      "description": "\u56fd\u5185\u514d\u8d39\u5f00\u53d1\u5de5\u5177/\u670d\u52a1\u6e05\u5355",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "Bingeljell/image-to-3dlab",
+      "url": "https://github.com/Bingeljell/image-to-3dlab",
+      "stars": 1479,
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2026-12-16",
+      "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture \u2192 textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Huny",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "prakash-chakraborty/free-tshirts-stickers-and-swag-for-developers",
+      "url": "https://github.com/prakash-chakraborty/free-tshirts-stickers-and-swag-for-developers",
+      "stars": 1182,
+      "spdx_id": "MIT",
+      "pushed_at": "2024-07-04",
+      "description": "List of free tshirts, stickers and swags available for developers",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "lucas-martinic/polyfork-catalog",
+      "url": "https://github.com/lucas-martinic/polyfork-catalog",
+      "stars": 1175,
+      "spdx_id": "unknown",
+      "pushed_at": "2026-12-19",
+      "description": "Free low-poly 3D models for three.js and the web: 4,308 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "sourcey/startup-credits",
+      "url": "https://github.com/sourcey/startup-credits",
+      "stars": 278,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-18",
+      "description": "Startup credits, offers and programs on the Sourcey record. Canonical YAML, every entry cited to the company's own page.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "doanbactam/awesome-builder-programs",
+      "url": "https://github.com/doanbactam/awesome-builder-programs",
+      "stars": 171,
+      "spdx_id": "unknown",
+      "pushed_at": "2026-12-16",
+      "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "avinash201199/awesome-startup-credits",
+      "url": "https://github.com/avinash201199/awesome-startup-credits",
+      "stars": 125,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-10-29",
+      "description": "A curated list of programs offering free credits, perks, and discounts for startups.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "t3-sh/cloudcredits.io",
+      "url": "https://github.com/t3-sh/cloudcredits.io",
+      "stars": 93,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-11-14",
+      "description": "Massive community list of free credits and discounts for clouds, SaaS, tools, etc - with zero affiliations or ads.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "wauputr4/bansos",
+      "url": "https://github.com/wauputr4/bansos",
+      "stars": 75,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-08",
+      "description": "bansos.dev - Promo developer Indonesia: domain gratis, AI credits, cloud credits, hosting free-tier, API credits, database credits, startup credits, diskon tools coding & hosting gratis. Open source.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "startup-matrix/startup-matrix",
+      "url": "https://github.com/startup-matrix/startup-matrix",
+      "stars": 72,
+      "spdx_id": "Apache-2.0",
+      "pushed_at": "2017-02-16",
+      "description": "Startup Matrix exported to CSV, JSON, Markdown and HTML formats. Credits to original article by Eric Stromberg.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "aidenixai/bootstrapped-credits",
+      "url": "https://github.com/aidenixai/bootstrapped-credits",
+      "stars": 48,
+      "spdx_id": "unknown",
+      "pushed_at": "2026-12-10",
+      "description": "Awesome list of startup credits you can get without VC: what bootstrapped companies actually get, how long it lasts, when we checked.",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "robhunter/agentdeals",
+      "url": "https://github.com/robhunter/agentdeals",
+      "stars": 27,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-19",
+      "description": "Catalogue of developer infrastructure free tiers, startup credits and pricing, with side-by-side vendor comparisons for hosting, databases and AI APIs. Website, JSON API and MCP server, read by coding",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "cliwant/mcp-sam-gov",
+      "url": "https://github.com/cliwant/mcp-sam-gov",
+      "stars": 21,
+      "spdx_id": "MIT",
+      "pushed_at": "2026-12-14",
+      "description": "Keyless-first MCP server - 150 tools for US federal + state/local (SLED) government contracting, spending, regulation & partner vetting. SAM.gov, USAspending, Grants.gov, OFAC, FDIC, EPA, CourtListene",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "repo": "Permify/deez-deelz",
+      "url": "https://github.com/Permify/deez-deelz",
+      "stars": 17,
+      "spdx_id": "CC0-1.0",
+      "pushed_at": "2023-12-25",
+      "description": "Deez Deelz is a curated  list of Startup Discounts and Credits by Permify. Apply dozens of discounts to save 1,000s of dollars from AWS to Notion!",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    }
+  ],
+  "posted_federal_grants": [
+    {
+      "id": "364305",
+      "opp_number": "G27AS00041",
+      "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
+      "agency": "Geological Survey",
+      "status": "posted",
+      "open_date": "11/24/2026",
+      "close_date": "01/08/2027",
+      "url": "https://www.grants.gov/search-results-detail/364305",
+      "query": "open source software",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "358004",
+      "opp_number": "25-531",
+      "title": "Cybersecurity Innovation for Cyberinfrastructure (CICI)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "01/04/2025",
+      "close_date": "01/20/2027",
+      "url": "https://www.grants.gov/search-results-detail/358004",
+      "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "358380",
+      "opp_number": "HQ003425NFOEASD03",
+      "title": "Department of War Cyber Service Academy (DoW CSA)",
+      "agency": "Washington Headquarters Services",
+      "status": "posted",
+      "open_date": "01/23/2025",
+      "close_date": "01/22/2030",
+      "url": "https://www.grants.gov/search-results-detail/358380",
+      "query": "cybersecurity",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "364308",
+      "opp_number": "DFOP0020022",
+      "title": "Port of Colombo Digitalization Project",
+      "agency": "Bureau of South and Central Asian Affairs",
+      "status": "posted",
+      "open_date": "12/03/2026",
+      "close_date": "02/01/2027",
+      "url": "https://www.grants.gov/search-results-detail/364308",
+      "query": "cybersecurity",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "364330",
+      "opp_number": "DE-FOA-0003642",
+      "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
+      "agency": "Advanced Research Projects Agency Energy",
+      "status": "posted",
+      "open_date": "12/02/2026",
+      "close_date": "02/02/2027",
+      "url": "https://www.grants.gov/search-results-detail/364330",
+      "query": "open source software",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "364346",
+      "opp_number": "EPA-OA-OASES-26-13",
+      "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+      "agency": "Environmental Protection Agency",
+      "status": "posted",
+      "open_date": "12/04/2026",
+      "close_date": "02/03/2027",
+      "url": "https://www.grants.gov/search-results-detail/364346",
+      "query": "cybersecurity",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "320753",
+      "opp_number": "PD-19-127Y",
+      "title": "Science of Learning and Augmented Intelligence (SL)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "09/19/2019",
+      "close_date": "02/10/2027",
+      "url": "https://www.grants.gov/search-results-detail/320753",
+      "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "359003",
+      "opp_number": "PAR-26-040",
+      "title": "Advancing Bioinformatics, Translational Bioinformatics and Computational Biology Research (R01 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "open_date": "02/11/2026",
+      "close_date": "03/05/2029",
+      "url": "https://www.grants.gov/search-results-detail/359003",
+      "query": "machine learning",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "325932",
+      "opp_number": "W911NF-20-S-0008",
+      "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
+      "agency": "Dept of the Army -- Materiel Command",
+      "status": "posted",
+      "open_date": "04/01/2020",
+      "close_date": "03/31/2029",
+      "url": "https://www.grants.gov/search-results-detail/325932",
+      "query": "machine learning",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "361238",
+      "opp_number": "26-503",
+      "title": "Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "02/04/2026",
+      "close_date": "04/05/2027",
+      "url": "https://www.grants.gov/search-results-detail/361238",
+      "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "358934",
+      "opp_number": "PAR-25-416",
+      "title": "NIGMS National and Regional Resources (R24 - Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "open_date": "06/11/2025",
+      "close_date": "06/14/2027",
+      "url": "https://www.grants.gov/search-results-detail/358934",
+      "query": "open source software",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "361249",
+      "opp_number": "26-504",
+      "title": "Postdoctoral Research Fellowships in Biology (PRFB)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "02/05/2026",
+      "close_date": "09/28/2027",
+      "url": "https://www.grants.gov/search-results-detail/361249",
+      "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "356623",
+      "opp_number": "DE-FOA-0003467",
+      "title": "SEEDING CRITICAL ADVANCES FOR LEADING ENERGY TECHNOLOGIES WITH UNTAPPED POTENTIAL (SCALEUP) READY",
+      "agency": "Advanced Research Projects Agency Energy",
+      "status": "posted",
+      "open_date": "10/02/2024",
+      "close_date": "09/29/2029",
+      "url": "https://www.grants.gov/search-results-detail/356623",
+      "query": "open source software",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "361008",
+      "opp_number": "26-501",
+      "title": "Collaboratory to Advance Mathematics Education and Learning (CAMEL) for K-12",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "12/12/2025",
+      "close_date": "10/05/2076",
+      "url": "https://www.grants.gov/search-results-detail/361008",
+      "query": "machine learning",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "363268",
+      "opp_number": "26-512",
+      "title": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "07/21/2026",
+      "close_date": "11/03/2027",
+      "url": "https://www.grants.gov/search-results-detail/363268",
+      "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "350230",
+      "opp_number": "PD-24-1340",
+      "title": "Research in the Formation of Engineers (RFE)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "09/17/2023",
+      "close_date": "11/10/2076",
+      "url": "https://www.grants.gov/search-results-detail/350230",
+      "query": "machine learning",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "358036",
+      "opp_number": "25-533",
+      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "01/07/2025",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/358036",
+      "query": "open source software",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
     }
   ]
 }
