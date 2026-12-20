@@ -1,7 +1,7 @@
 {
   "schema_id": "universal.public_funding_credits_index.v2",
   "repo": "Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory",
-  "updated_at": "2026-12-20T07:18:28.113609+00:00",
+  "updated_at": "2026-12-20T12:54:53.817680+00:00",
   "disclaimer": "Verify live eligibility, credit caps, and deadlines on each official program page.",
   "official_programs_count": 20,
   "community_lists_count": 31,
@@ -213,9 +213,9 @@
     {
       "repo": "ripienaar/free-for-dev",
       "url": "https://github.com/ripienaar/free-for-dev",
-      "stars": 146081,
+      "stars": 146108,
       "spdx_id": "unknown",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
       "verified_date": "2026-12-20",
       "stale_preserved": false
@@ -223,7 +223,7 @@
     {
       "repo": "unclecode/crawl4ai",
       "url": "https://github.com/unclecode/crawl4ai",
-      "stars": 89202,
+      "stars": 89213,
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-18",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe",
@@ -233,9 +233,9 @@
     {
       "repo": "mnfst/awesome-free-llm-apis",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "stars": 15530,
+      "stars": 15549,
       "spdx_id": "CC0-1.0",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "description": "List of Permanent Free LLM APIs  (API Keys)",
       "verified_date": "2026-12-20",
       "stale_preserved": false
@@ -243,7 +243,7 @@
     {
       "repo": "is-a-dev/register",
       "url": "https://github.com/is-a-dev/register",
-      "stars": 12186,
+      "stars": 12190,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-20",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
@@ -253,9 +253,9 @@
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "stars": 6889,
+      "stars": 6895,
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "description": "134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
       "verified_date": "2026-12-20",
       "stale_preserved": false
@@ -263,7 +263,7 @@
     {
       "repo": "Arthur-Ficial/apfel",
       "url": "https://github.com/Arthur-Ficial/apfel",
-      "stars": 6673,
+      "stars": 6675,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-13",
       "description": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat - all on-device via Apple Intelligence. No API keys, no cloud, no downloads.",
@@ -283,7 +283,7 @@
     {
       "repo": "strelov1/freehire",
       "url": "https://github.com/strelov1/freehire",
-      "stars": 4060,
+      "stars": 4065,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-20",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
@@ -293,7 +293,7 @@
     {
       "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
       "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
-      "stars": 3557,
+      "stars": 3559,
       "spdx_id": "unknown",
       "pushed_at": "2026-12-20",
       "description": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to ",
@@ -303,7 +303,7 @@
     {
       "repo": "intentfreedomain/FreeDomain",
       "url": "https://github.com/intentfreedomain/FreeDomain",
-      "stars": 3185,
+      "stars": 3187,
       "spdx_id": "MIT",
       "pushed_at": "2026-11-12",
       "description": "A Free Domain For Everyone.",
@@ -323,7 +323,7 @@
     {
       "repo": "open-domains/register",
       "url": "https://github.com/open-domains/register",
-      "stars": 2616,
+      "stars": 2617,
       "spdx_id": "MIT",
       "pushed_at": "2026-07-31",
       "description": "Free subdomains for personal sites, open-source projects, and more.",
@@ -343,7 +343,7 @@
     {
       "repo": "zebbern/no-cost-ai",
       "url": "https://github.com/zebbern/no-cost-ai",
-      "stars": 2496,
+      "stars": 2498,
       "spdx_id": "MIT",
       "pushed_at": "2026-09-21",
       "description": "80+ free AI services for chat, image, video, voice & APIs (may sometimes include access to lead gen ai models for free)",
@@ -363,7 +363,7 @@
     {
       "repo": "travisvn/openai-edge-tts",
       "url": "https://github.com/travisvn/openai-edge-tts",
-      "stars": 2198,
+      "stars": 2200,
       "spdx_id": "GPL-3.0",
       "pushed_at": "2025-07-01",
       "description": "Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs",
@@ -375,7 +375,7 @@
       "url": "https://github.com/wdhdev/free-for-life",
       "stars": 1832,
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-20",
       "description": "A huge list of great stuff you can get for free!",
       "verified_date": "2026-12-20",
       "stale_preserved": false
@@ -393,7 +393,7 @@
     {
       "repo": "Bingeljell/image-to-3dlab",
       "url": "https://github.com/Bingeljell/image-to-3dlab",
-      "stars": 1479,
+      "stars": 1482,
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-16",
       "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture \u2192 textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Huny",
@@ -413,7 +413,7 @@
     {
       "repo": "lucas-martinic/polyfork-catalog",
       "url": "https://github.com/lucas-martinic/polyfork-catalog",
-      "stars": 1176,
+      "stars": 1177,
       "spdx_id": "unknown",
       "pushed_at": "2026-12-20",
       "description": "Free low-poly 3D models for three.js and the web: 4,318 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.",
@@ -495,7 +495,7 @@
       "url": "https://github.com/robhunter/agentdeals",
       "stars": 27,
       "spdx_id": "MIT",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "description": "Catalogue of developer infrastructure free tiers, startup credits and pricing, with side-by-side vendor comparisons for hosting, databases and AI APIs. Website, JSON API and MCP server, read by coding",
       "verified_date": "2026-12-20",
       "stale_preserved": false
