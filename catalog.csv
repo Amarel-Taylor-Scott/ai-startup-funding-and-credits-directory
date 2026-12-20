@@ -1,18 +1,18 @@
-kind,name,category,url,stars,note,verified_date
-official_program,Cloudflare for Startups,cloud_credits,https://www.cloudflare.com/forstartups/,,"Verify current credit tier, eligibility, and terms directly on official page",2026-12-20
-official_program,AWS Activate,cloud_credits,https://aws.amazon.com/activate/,,Startup cloud credits (Founders & Portfolio tiers); confirm live terms,2026-12-20
-official_program,Google for Startups Cloud Program,cloud_credits,https://cloud.google.com/startup,,Verify live AI/cloud credit tiers and eligibility on official page,2026-12-20
-official_program,Microsoft for Startups Founders Hub,cloud_credits,https://www.microsoft.com/en-us/startups,,Azure and AI tools startup benefits; verify live eligibility,2026-12-20
-official_program,NVIDIA Inception,ai_startup_program,https://www.nvidia.com/en-us/startups/,,Free virtual accelerator program for AI/data-science startups,2026-12-20
-official_program,Anthropic Startup Program,ai_api_credits,https://www.anthropic.com/,,Check current partner/startup credit availability via official channels,2026-12-20
-official_program,OpenAI Startup Programs,ai_api_credits,https://openai.com/,,Check current accelerator/VC partner credit programs,2026-12-20
-official_program,Y Combinator,accelerator_funding,https://www.ycombinator.com/apply,,Check current batch deadline and official terms,2026-12-20
-official_program,Techstars,accelerator_funding,https://www.techstars.com/accelerators,,Global accelerator cohorts; verify location/remote terms,2026-12-20
-official_program,Antler,accelerator_funding,https://www.antler.co/,,Day-zero startup residency and pre-seed funding,2026-12-20
-official_program,NSF SBIR / STTR (America's Seed Fund),non_dilutive_grants,https://seedfund.nsf.gov/,,US non-dilutive R&D grant program; verify eligibility & solicitation windows,2026-12-20
-official_program,SBIR.gov Federal Grants Directory,non_dilutive_grants,https://www.sbir.gov/,,Official federal non-dilutive grant portal,2026-12-20
-official_program,GitHub Open Source & Education Benefits,free_tiers,https://github.com/sponsors,,"Check official open-source, maintainer, and student/education programs",2026-12-20
-official_program,Hugging Face Open-Source & Compute Grants,free_tiers,https://huggingface.co/,,Check current community GPU grants and open-weight resources,2026-12-20
-community_repo,pegaltier/awesome-utils-dev,community_list,https://github.com/pegaltier/awesome-utils-dev,311,"📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",2026-12-20
-community_repo,nowork-studio/awesome-ai-startups,community_list,https://github.com/nowork-studio/awesome-ai-startups,242,"A curated list of indie-built AI startups - bootstrapped, pre-seed, and angel-funded products only.",2026-12-20
-community_repo,vinitshahdeo/awesome-ai-startups-hiring,community_list,https://github.com/vinitshahdeo/awesome-ai-startups-hiring,96,"Discover a curated list of 200+ well-funded AI startups actively hiring software engineers in 2026. Explore funding data, categories, and interview prep guides.",2026-12-20
+kind,name,category,url,stars,bootstrapped_no_vc_required,note,verified_date
+official_program,Cloudflare for Startups,cloud_credits,https://www.cloudflare.com/forstartups/,,True,"Verify current credit tier, eligibility, and terms directly on official page",2026-12-20
+official_program,AWS Activate,cloud_credits,https://aws.amazon.com/activate/,,True,Startup cloud credits (Founders & Portfolio tiers); confirm live terms,2026-12-20
+official_program,Google for Startups Cloud Program,cloud_credits,https://cloud.google.com/startup,,True,Verify live AI/cloud credit tiers and eligibility on official page,2026-12-20
+official_program,Microsoft for Startups Founders Hub,cloud_credits,https://www.microsoft.com/en-us/startups,,True,Azure and AI tools startup benefits; verify live eligibility,2026-12-20
+official_program,NVIDIA Inception,ai_startup_program,https://www.nvidia.com/en-us/startups/,,True,Free virtual accelerator program for AI/data-science startups,2026-12-20
+official_program,Claude for Startups (Anthropic),ai_api_credits,https://claude.com/programs/startups,,False,Verified official program page (redirected from anthropic.com/startups); check partner terms,2026-12-20
+official_program,OpenAI Developer & Startup API Platform,ai_api_credits,https://developers.openai.com/,,False,Check current accelerator/VC partner credit programs and API docs,2026-12-20
+official_program,Y Combinator,accelerator_funding,https://www.ycombinator.com/apply,,True,Check current batch deadline and official terms,2026-12-20
+official_program,Techstars,accelerator_funding,https://www.techstars.com/accelerators,,True,Global accelerator cohorts; verify location/remote terms,2026-12-20
+official_program,Antler,accelerator_funding,https://www.antler.co/,,True,Day-zero startup residency and pre-seed funding,2026-12-20
+official_program,NSF SBIR / STTR (America's Seed Fund),non_dilutive_grants,https://seedfund.nsf.gov/,,True,US non-dilutive R&D grant program; verify eligibility & solicitation windows,2026-12-20
+official_program,SBIR.gov Federal Grants Directory,non_dilutive_grants,https://www.sbir.gov/,,True,Official federal non-dilutive grant portal,2026-12-20
+official_program,GitHub Open Source & Education Benefits,free_tiers,https://github.com/sponsors,,True,"Check official open-source, maintainer, and student/education programs",2026-12-20
+official_program,Hugging Face Pricing & Community Tiers,free_tiers,https://huggingface.co/pricing,,True,Verified official pricing/tier page; check current community GPU grants,2026-12-20
+community_repo,pegaltier/awesome-utils-dev,community_list,https://github.com/pegaltier/awesome-utils-dev,311,,"📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",2026-12-20
+community_repo,nowork-studio/awesome-ai-startups,community_list,https://github.com/nowork-studio/awesome-ai-startups,242,,"A curated list of indie-built AI startups - bootstrapped, pre-seed, and angel-funded products only.",2026-12-20
+community_repo,vinitshahdeo/awesome-ai-startups-hiring,community_list,https://github.com/vinitshahdeo/awesome-ai-startups-hiring,96,,"Discover a curated list of 200+ well-funded AI startups actively hiring software engineers in 2026. Explore funding data, categories, and interview prep guides.",2026-12-20

@@ -90,12 +90,12 @@ def build_index(root: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
     (root / "index.json").write_text(json.dumps(payload, indent=indent) + "\n", encoding="utf-8")
 
     with (root / "catalog.csv").open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=["kind", "name", "category", "url", "stars", "note", "verified_date"])
+        w = csv.DictWriter(fh, fieldnames=["kind", "name", "category", "url", "stars", "bootstrapped_no_vc_required", "note", "verified_date"])
         w.writeheader()
         for p in official:
-            w.writerow({"kind": "official_program", "name": p["name"], "category": p["category"], "url": p["url"], "stars": "", "note": p["note"], "verified_date": today})
+            w.writerow({"kind": "official_program", "name": p["name"], "category": p["category"], "url": p["url"], "stars": "", "bootstrapped_no_vc_required": p.get("bootstrapped_no_vc_required", ""), "note": p["note"], "verified_date": p.get("verified_date", today)})
         for r in repos:
-            w.writerow({"kind": "community_repo", "name": r["repo"], "category": "community_list", "url": r["url"], "stars": r["stars"], "note": r["description"], "verified_date": r["verified_date"]})
+            w.writerow({"kind": "community_repo", "name": r["repo"], "category": "community_list", "url": r["url"], "stars": r["stars"], "bootstrapped_no_vc_required": "", "note": r["description"], "verified_date": r["verified_date"]})
 
     md = [
         "# AI Startup Funding, Cloud Credits, Grants & Free Tiers Directory",
@@ -105,11 +105,13 @@ def build_index(root: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "Machine-readable JSON for zero-credential agents: `index.json` | Flat export: `catalog.csv`.",
         "",
         "## Official Startup Programs, Credits & Non-Dilutive Grants",
-        "| Program | Category | Official Link | Notes |",
-        "| :--- | :--- | :--- | :--- |",
+        "| Program | Category | VC-Free? | Verified | Official Link | Notes |",
+        "| :--- | :--- | :---: | :--- | :--- | :--- |",
     ]
     for p in official:
-        md.append(f"| **{p['name']}** | `{p['category']}` | [{p['url']}]({p['url']}) | {p['note']} |")
+        vc_free = "yes" if p.get("bootstrapped_no_vc_required") else "partner"
+        vdate = p.get("verified_date", today)
+        md.append(f"| **{p['name']}** | `{p['category']}` | `{vc_free}` | `{vdate}` | [{p['url']}]({p['url']}) | {p['note']} |")
     md += ["", "## Top Community Lists & Free-Tier Trackers (Live GitHub API)", "| Repository | Stars | Last Push | Description |", "| :--- | ---: | :--- | :--- |"]
     for r in repos:
         md.append(f"| [{r['repo']}]({r['url']}) | {r['stars']:,} | `{r['pushed_at']}` | {r['description'].replace('|','/')} |")

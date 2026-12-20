@@ -1,7 +1,7 @@
 {
   "schema_id": "universal.public_funding_credits_index.v1",
   "repo": "Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory",
-  "updated_at": "2026-12-20T02:31:09.195953+00:00",
+  "updated_at": "2026-12-20T02:46:50.519456+00:00",
   "disclaimer": "Verify live eligibility, credit caps, and deadlines on each official program page.",
   "official_programs_count": 14,
   "community_lists_count": 3,
@@ -11,85 +11,113 @@
       "name": "Cloudflare for Startups",
       "category": "cloud_credits",
       "url": "https://www.cloudflare.com/forstartups/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Verify current credit tier, eligibility, and terms directly on official page"
     },
     {
       "name": "AWS Activate",
       "category": "cloud_credits",
       "url": "https://aws.amazon.com/activate/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Startup cloud credits (Founders & Portfolio tiers); confirm live terms"
     },
     {
       "name": "Google for Startups Cloud Program",
       "category": "cloud_credits",
       "url": "https://cloud.google.com/startup",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Verify live AI/cloud credit tiers and eligibility on official page"
     },
     {
       "name": "Microsoft for Startups Founders Hub",
       "category": "cloud_credits",
       "url": "https://www.microsoft.com/en-us/startups",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Azure and AI tools startup benefits; verify live eligibility"
     },
     {
       "name": "NVIDIA Inception",
       "category": "ai_startup_program",
       "url": "https://www.nvidia.com/en-us/startups/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Free virtual accelerator program for AI/data-science startups"
     },
     {
-      "name": "Anthropic Startup Program",
+      "name": "Claude for Startups (Anthropic)",
       "category": "ai_api_credits",
-      "url": "https://www.anthropic.com/",
-      "note": "Check current partner/startup credit availability via official channels"
+      "url": "https://claude.com/programs/startups",
+      "bootstrapped_no_vc_required": false,
+      "verified_date": "2026-12-20",
+      "note": "Verified official program page (redirected from anthropic.com/startups); check partner terms"
     },
     {
-      "name": "OpenAI Startup Programs",
+      "name": "OpenAI Developer & Startup API Platform",
       "category": "ai_api_credits",
-      "url": "https://openai.com/",
-      "note": "Check current accelerator/VC partner credit programs"
+      "url": "https://developers.openai.com/",
+      "bootstrapped_no_vc_required": false,
+      "verified_date": "2026-12-20",
+      "note": "Check current accelerator/VC partner credit programs and API docs"
     },
     {
       "name": "Y Combinator",
       "category": "accelerator_funding",
       "url": "https://www.ycombinator.com/apply",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Check current batch deadline and official terms"
     },
     {
       "name": "Techstars",
       "category": "accelerator_funding",
       "url": "https://www.techstars.com/accelerators",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Global accelerator cohorts; verify location/remote terms"
     },
     {
       "name": "Antler",
       "category": "accelerator_funding",
       "url": "https://www.antler.co/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Day-zero startup residency and pre-seed funding"
     },
     {
       "name": "NSF SBIR / STTR (America's Seed Fund)",
       "category": "non_dilutive_grants",
       "url": "https://seedfund.nsf.gov/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "US non-dilutive R&D grant program; verify eligibility & solicitation windows"
     },
     {
       "name": "SBIR.gov Federal Grants Directory",
       "category": "non_dilutive_grants",
       "url": "https://www.sbir.gov/",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Official federal non-dilutive grant portal"
     },
     {
       "name": "GitHub Open Source & Education Benefits",
       "category": "free_tiers",
       "url": "https://github.com/sponsors",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
       "note": "Check official open-source, maintainer, and student/education programs"
     },
     {
-      "name": "Hugging Face Open-Source & Compute Grants",
+      "name": "Hugging Face Pricing & Community Tiers",
       "category": "free_tiers",
-      "url": "https://huggingface.co/",
-      "note": "Check current community GPU grants and open-weight resources"
+      "url": "https://huggingface.co/pricing",
+      "bootstrapped_no_vc_required": true,
+      "verified_date": "2026-12-20",
+      "note": "Verified official pricing/tier page; check current community GPU grants"
     }
   ],
   "community_lists": [
