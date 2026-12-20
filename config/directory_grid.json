@@ -1,0 +1,32 @@
+{
+  "schema_id": "universal.directory_updater_grid.v1",
+  "generation": 1,
+  "active_cell_id": "funding_credits_daily_v1",
+  "parameters": {
+    "per_query_limit": { "type": "integer_range", "low": 3, "active": 10, "high": 30 },
+    "max_description_chars": { "type": "integer_range", "low": 60, "active": 200, "high": 500 },
+    "http_timeout_seconds": { "type": "integer_range", "low": 5, "active": 20, "high": 60 },
+    "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 }
+  },
+  "official_programs": [
+    { "name": "Cloudflare for Startups", "category": "cloud_credits", "url": "https://www.cloudflare.com/forstartups/", "note": "Verify current credit tier, eligibility, and terms directly on official page" },
+    { "name": "AWS Activate", "category": "cloud_credits", "url": "https://aws.amazon.com/activate/", "note": "Startup cloud credits (Founders & Portfolio tiers); confirm live terms" },
+    { "name": "Google for Startups Cloud Program", "category": "cloud_credits", "url": "https://cloud.google.com/startup", "note": "Verify live AI/cloud credit tiers and eligibility on official page" },
+    { "name": "Microsoft for Startups Founders Hub", "category": "cloud_credits", "url": "https://www.microsoft.com/en-us/startups", "note": "Azure and AI tools startup benefits; verify live eligibility" },
+    { "name": "NVIDIA Inception", "category": "ai_startup_program", "url": "https://www.nvidia.com/en-us/startups/", "note": "Free virtual accelerator program for AI/data-science startups" },
+    { "name": "Anthropic Startup Program", "category": "ai_api_credits", "url": "https://www.anthropic.com/", "note": "Check current partner/startup credit availability via official channels" },
+    { "name": "OpenAI Startup Programs", "category": "ai_api_credits", "url": "https://openai.com/", "note": "Check current accelerator/VC partner credit programs" },
+    { "name": "Y Combinator", "category": "accelerator_funding", "url": "https://www.ycombinator.com/apply", "note": "Check current batch deadline and official terms" },
+    { "name": "Techstars", "category": "accelerator_funding", "url": "https://www.techstars.com/accelerators", "note": "Global accelerator cohorts; verify location/remote terms" },
+    { "name": "Antler", "category": "accelerator_funding", "url": "https://www.antler.co/", "note": "Day-zero startup residency and pre-seed funding" },
+    { "name": "NSF SBIR / STTR (America's Seed Fund)", "category": "non_dilutive_grants", "url": "https://seedfund.nsf.gov/", "note": "US non-dilutive R&D grant program; verify eligibility & solicitation windows" },
+    { "name": "SBIR.gov Federal Grants Directory", "category": "non_dilutive_grants", "url": "https://www.sbir.gov/", "note": "Official federal non-dilutive grant portal" },
+    { "name": "GitHub Open Source & Education Benefits", "category": "free_tiers", "url": "https://github.com/sponsors", "note": "Check official open-source, maintainer, and student/education programs" },
+    { "name": "Hugging Face Open-Source & Compute Grants", "category": "free_tiers", "url": "https://huggingface.co/", "note": "Check current community GPU grants and open-weight resources" }
+  ],
+  "github_queries": [
+    "awesome startup credits OR free for dev",
+    "awesome ai grants OR startup funding",
+    "free llm api tiers github"
+  ]
+}
