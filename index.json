@@ -1,11 +1,11 @@
 {
   "schema_id": "universal.public_funding_credits_index.v2",
   "repo": "Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory",
-  "updated_at": "2026-12-20T04:55:03.490450+00:00",
+  "updated_at": "2026-12-20T07:18:28.113609+00:00",
   "disclaimer": "Verify live eligibility, credit caps, and deadlines on each official program page.",
   "official_programs_count": 20,
   "community_lists_count": 31,
-  "posted_federal_grants_count": 17,
+  "posted_federal_grants_count": 34,
   "fetch_errors": [],
   "official_programs": [
     {
@@ -213,7 +213,7 @@
     {
       "repo": "ripienaar/free-for-dev",
       "url": "https://github.com/ripienaar/free-for-dev",
-      "stars": 146077,
+      "stars": 146081,
       "spdx_id": "unknown",
       "pushed_at": "2026-12-19",
       "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
@@ -223,7 +223,7 @@
     {
       "repo": "unclecode/crawl4ai",
       "url": "https://github.com/unclecode/crawl4ai",
-      "stars": 89200,
+      "stars": 89202,
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-18",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe",
@@ -233,7 +233,7 @@
     {
       "repo": "mnfst/awesome-free-llm-apis",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "stars": 15525,
+      "stars": 15530,
       "spdx_id": "CC0-1.0",
       "pushed_at": "2026-12-19",
       "description": "List of Permanent Free LLM APIs  (API Keys)",
@@ -243,7 +243,7 @@
     {
       "repo": "is-a-dev/register",
       "url": "https://github.com/is-a-dev/register",
-      "stars": 12185,
+      "stars": 12186,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-20",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
@@ -253,7 +253,7 @@
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "stars": 6887,
+      "stars": 6889,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-19",
       "description": "134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
@@ -295,7 +295,7 @@
       "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
       "stars": 3557,
       "spdx_id": "unknown",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "description": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to ",
       "verified_date": "2026-12-20",
       "stale_preserved": false
@@ -303,7 +303,7 @@
     {
       "repo": "intentfreedomain/FreeDomain",
       "url": "https://github.com/intentfreedomain/FreeDomain",
-      "stars": 3184,
+      "stars": 3185,
       "spdx_id": "MIT",
       "pushed_at": "2026-11-12",
       "description": "A Free Domain For Everyone.",
@@ -413,10 +413,10 @@
     {
       "repo": "lucas-martinic/polyfork-catalog",
       "url": "https://github.com/lucas-martinic/polyfork-catalog",
-      "stars": 1175,
+      "stars": 1176,
       "spdx_id": "unknown",
-      "pushed_at": "2026-12-19",
-      "description": "Free low-poly 3D models for three.js and the web: 4,308 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.",
+      "pushed_at": "2026-12-20",
+      "description": "Free low-poly 3D models for three.js and the web: 4,318 GLB models and 41 themed kits, CC BY 4.0. The public index of polyfork.dev.",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     },
@@ -523,6 +523,71 @@
   ],
   "posted_federal_grants": [
     {
+      "id": "337460",
+      "opp_number": "SFOP0008547",
+      "title": "Notice of Intent:  Program to End Modern Slavery FY 2022",
+      "agency": "Office to Monitor-Combat Trafficking in Persons",
+      "status": "posted",
+      "open_date": "01/21/2022",
+      "close_date": "01/01/2099",
+      "url": "https://www.grants.gov/search-results-detail/337460",
+      "query": "human trafficking",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "345478",
+      "opp_number": "SFOP0009339",
+      "title": "Notice of Intent:  Program to End Modern Slavery FY 2023",
+      "agency": "Office to Monitor-Combat Trafficking in Persons",
+      "status": "posted",
+      "open_date": "01/20/2023",
+      "close_date": "01/01/2099",
+      "url": "https://www.grants.gov/search-results-detail/345478",
+      "query": "human trafficking",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "358289",
+      "opp_number": "DFOP0017042",
+      "title": "Notice of Intent:  Program to End Modern Slavery FY 2025",
+      "agency": "Office to Monitor-Combat Trafficking in Persons",
+      "status": "posted",
+      "open_date": "01/16/2025",
+      "close_date": "01/01/2099",
+      "url": "https://www.grants.gov/search-results-detail/358289",
+      "query": "human trafficking",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "363384",
+      "opp_number": "DFOP0018774",
+      "title": "TIP Office International Programs to Combat Human Trafficking Annual Program Statement",
+      "agency": "Office to Monitor-Combat Trafficking in Persons",
+      "status": "posted",
+      "open_date": "07/29/2026",
+      "close_date": "01/01/2099",
+      "url": "https://www.grants.gov/search-results-detail/363384",
+      "query": "human trafficking",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "364375",
+      "opp_number": "O-BJA-2026-172838",
+      "title": "OJP FY 2026 Special Attorneys Program Round 13",
+      "agency": "Bureau of Justice Assistance",
+      "status": "posted",
+      "open_date": "12/11/2026",
+      "close_date": "01/06/2027",
+      "url": "https://www.grants.gov/search-results-detail/364375",
+      "query": "human trafficking",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
       "id": "364305",
       "opp_number": "G27AS00041",
       "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
@@ -532,6 +597,19 @@
       "close_date": "01/08/2027",
       "url": "https://www.grants.gov/search-results-detail/364305",
       "query": "open source software",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "344634",
+      "opp_number": "PD-22-1332",
+      "title": "Social Psychology",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "11/22/2022",
+      "close_date": "01/15/2027",
+      "url": "https://www.grants.gov/search-results-detail/344634",
+      "query": "open science infrastructure",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     },
@@ -558,6 +636,32 @@
       "close_date": "01/22/2030",
       "url": "https://www.grants.gov/search-results-detail/358380",
       "query": "cybersecurity",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "356903",
+      "opp_number": "PAR-25-053",
+      "title": "Translational Neural Devices (R61/R33 - Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "open_date": "10/29/2024",
+      "close_date": "01/28/2027",
+      "url": "https://www.grants.gov/search-results-detail/356903",
+      "query": "software verification",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "358823",
+      "opp_number": "PAR-25-383",
+      "title": "Blueprint MedTech Translator (UG3/UH3 - Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "open_date": "06/17/2025",
+      "close_date": "01/28/2028",
+      "url": "https://www.grants.gov/search-results-detail/358823",
+      "query": "software verification",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     },
@@ -596,7 +700,7 @@
       "open_date": "12/04/2026",
       "close_date": "02/03/2027",
       "url": "https://www.grants.gov/search-results-detail/364346",
-      "query": "cybersecurity",
+      "query": "open source software",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     },
@@ -610,6 +714,32 @@
       "close_date": "02/10/2027",
       "url": "https://www.grants.gov/search-results-detail/320753",
       "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "362551",
+      "opp_number": "26-511",
+      "title": "NSF Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs: A Pilot Emphasis on Scientific Instrumentati",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "05/22/2026",
+      "close_date": "03/04/2027",
+      "url": "https://www.grants.gov/search-results-detail/362551",
+      "query": "small business innovation research",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "364255",
+      "opp_number": "26-510",
+      "title": "Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs: Developing Deep Technologies that Advance U.S. C",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "11/12/2026",
+      "close_date": "03/04/2027",
+      "url": "https://www.grants.gov/search-results-detail/364255",
+      "query": "small business innovation research",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     },
@@ -640,6 +770,19 @@
       "stale_preserved": false
     },
     {
+      "id": "359671",
+      "opp_number": "PA-27-100",
+      "title": "NIH, CDC and FDA Small Business Innovation Research Grant (Parent SBIR [R43/R44] Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "open_date": "05/28/2026",
+      "close_date": "04/05/2027",
+      "url": "https://www.grants.gov/search-results-detail/359671",
+      "query": "small business innovation research",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
       "id": "361238",
       "opp_number": "26-503",
       "title": "Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS)",
@@ -649,6 +792,32 @@
       "close_date": "04/05/2027",
       "url": "https://www.grants.gov/search-results-detail/361238",
       "query": "artificial intelligence",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "359758",
+      "opp_number": "PA-27-101",
+      "title": "NIH Small Business Innovation Research (SBIR) Phase IIB Strategic Breakthrough Award (Parent [R44] Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "open_date": "05/28/2026",
+      "close_date": "04/05/2029",
+      "url": "https://www.grants.gov/search-results-detail/359758",
+      "query": "small business innovation research",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "351923",
+      "opp_number": "24-528",
+      "title": "EPSCoR Research Infrastructure Improvement (RII): EPSCoR Research Fellows",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "01/23/2024",
+      "close_date": "04/13/2027",
+      "url": "https://www.grants.gov/search-results-detail/351923",
+      "query": "open science infrastructure",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     },
@@ -692,6 +861,19 @@
       "stale_preserved": false
     },
     {
+      "id": "346203",
+      "opp_number": "PD-23-221Y",
+      "title": "Growing Research Access for Nationally Transformative Economic Development (GRANTED)",
+      "agency": "U.S. National Science Foundation",
+      "status": "posted",
+      "open_date": "02/17/2023",
+      "close_date": "10/02/2076",
+      "url": "https://www.grants.gov/search-results-detail/346203",
+      "query": "data integrity",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
       "id": "361008",
       "opp_number": "26-501",
       "title": "Collaboratory to Advance Mathematics Education and Learning (CAMEL) for K-12",
@@ -731,15 +913,54 @@
       "stale_preserved": false
     },
     {
-      "id": "358036",
-      "opp_number": "25-533",
-      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
+      "id": "364097",
+      "opp_number": "O-BJA-2026-172793",
+      "title": "OJP FY 2026 Integrity in American Elections Grant Program",
+      "agency": "Bureau of Justice Assistance",
+      "status": "posted",
+      "open_date": "10/15/2026",
+      "close_date": "12/22/2026",
+      "url": "https://www.grants.gov/search-results-detail/364097",
+      "query": "data integrity",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "300997",
+      "opp_number": "NNH18ZHA002N-MUSIC",
+      "title": "EONS 2018: Appendix E Minority University Research and Education Project (MUREP) for Sustainability and Innovation Collaborative &ndash; (MUSIC)",
+      "agency": "National Aeronautics and Space Administration",
+      "status": "posted",
+      "open_date": "02/22/2018",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/300997",
+      "query": "small business innovation research",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "339728",
+      "opp_number": "W911NF-22-S-0011",
+      "title": "Tactical Behaviors for Autonomous Maneuver",
+      "agency": "Dept of the Army -- Materiel Command",
+      "status": "posted",
+      "open_date": "04/22/2022",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/339728",
+      "query": "software verification",
+      "verified_date": "2026-12-20",
+      "stale_preserved": false
+    },
+    {
+      "id": "353475",
+      "opp_number": "PD-24-7414",
+      "title": "Cyberinfrastructure for Public Access and Open Science",
       "agency": "U.S. National Science Foundation",
       "status": "posted",
-      "open_date": "01/07/2025",
+      "open_date": "04/10/2024",
       "close_date": null,
-      "url": "https://www.grants.gov/search-results-detail/358036",
-      "query": "open source software",
+      "url": "https://www.grants.gov/search-results-detail/353475",
+      "query": "open science infrastructure",
       "verified_date": "2026-12-20",
       "stale_preserved": false
     }
