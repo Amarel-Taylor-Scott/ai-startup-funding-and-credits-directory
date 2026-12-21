@@ -10,7 +10,9 @@ ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from grants_gov_client import normalize_grants_response  # noqa: E402
+from mcp_grants_server import handle_jsonrpc_request  # noqa: E402
 from update_index import build_index  # noqa: E402
+from validate_directory import validate_directory  # noqa: E402
 
 ALLOWED_NUMBERS = {0, 1, -1, 0.0, 1.0}
 
@@ -133,4 +135,133 @@ def test_agent_discovery_manifests_hygiene_and_no_secrets():
         assert key in server_payload
     assert server_payload["repository"]["source"] == "github"
     assert not re.search(r"(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|xox[baprs]-[A-Za-z0-9-]+)", server_text)
+
+
+def test_validate_directory_passes_live_repo_and_catches_bad_rows(tmp_path):
+    report = validate_directory(ROOT)
+    assert report["ok"] is True, report["errors"]
+    assert report["counts"]["official_programs"] >= 20
+    assert report["counts"]["community_lists"] >= 1
+    assert report["counts"]["posted_federal_grants"] >= 1
+
+    # Synthetic broken directory fails closed on non-https link, duplicate URL, and unescaped CSV formula
+    grid = json.loads((ROOT / "config" / "directory_grid.json").read_text(encoding="utf-8"))
+    (tmp_path / "index.json").write_text(
+        json.dumps(
+            {
+                "official_programs": [
+                    {"name": "Bad Scheme", "category": "cloud_credits", "url": "http://insecure.example.org", "verified_date": "2026-12-20"},
+                    {"name": "Dup A", "category": "cloud_credits", "url": "https://dup.example.org", "verified_date": "2026-12-20"},
+                    {"name": "Dup B", "category": "cloud_credits", "url": "https://dup.example.org/", "verified_date": "2026-12-20"},
+                ],
+                "community_lists": [],
+                "posted_federal_grants": [],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (tmp_path / "catalog.csv").write_text("col1,col2\n=EVIL(),ok\n", encoding="utf-8")
+    (tmp_path / "server.json").write_text("{}", encoding="utf-8")
+    (tmp_path / "llms.txt").write_text("ok\n", encoding="utf-8")
+
+    bad_report = validate_directory(tmp_path, grid=grid)
+    assert bad_report["ok"] is False
+    assert any("disallowed_scheme:http" in e for e in bad_report["errors"])
+    assert any("duplicate_url:official_programs" in e for e in bad_report["errors"])
+    assert any("csv_unescaped_formula" in e for e in bad_report["errors"])
+    assert any("server_json_missing_key" in e for e in bad_report["errors"])
+
+
+def test_zero_key_grants_gov_jsonrpc_mcp_adapter():
+    grid = json.loads((ROOT / "config" / "directory_grid.json").read_text(encoding="utf-8"))
+
+    init_resp = handle_jsonrpc_request(
+        {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}},
+        ROOT,
+        grid,
+    )
+    assert init_resp is not None
+    assert init_resp["result"]["serverInfo"]["name"] == "ai-startup-funding-and-credits-directory"
+
+    list_resp = handle_jsonrpc_request(
+        {"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}},
+        ROOT,
+        grid,
+    )
+    tool_names = {t["name"] for t in list_resp["result"]["tools"]}
+    assert tool_names == {
+        "search_directory_programs",
+        "search_cached_federal_grants",
+        "query_live_grants_gov",
+    }
+
+    prog_resp = handle_jsonrpc_request(
+        {
+            "jsonrpc": "2.0",
+            "id": 3,
+            "method": "tools/call",
+            "params": {
+                "name": "search_directory_programs",
+                "arguments": {"query": "cloudflare", "bootstrapped_only": True, "limit": 5},
+            },
+        },
+        ROOT,
+        grid,
+    )
+    assert prog_resp["result"]["isError"] is False
+    assert prog_resp["result"]["structuredContent"]["count"] >= 1
+
+    cached_resp = handle_jsonrpc_request(
+        {
+            "jsonrpc": "2.0",
+            "id": 4,
+            "method": "tools/call",
+            "params": {
+                "name": "search_cached_federal_grants",
+                "arguments": {"query": "cybersecurity", "limit": 5},
+            },
+        },
+        ROOT,
+        grid,
+    )
+    assert cached_resp["result"]["structuredContent"]["count"] >= 1
+
+    def fake_live_fetcher(keyword, **kwargs):
+        return [
+            {
+                "id": "999001",
+                "opp_number": "NSF-LIVE-01",
+                "title": f"Live match for {keyword}",
+                "agency": "NSF",
+                "status": "posted",
+                "url": "https://www.grants.gov/search-results-detail/999001",
+                "verified_date": kwargs["verified_date"],
+            }
+        ]
+
+    live_resp = handle_jsonrpc_request(
+        {
+            "jsonrpc": "2.0",
+            "id": 5,
+            "method": "tools/call",
+            "params": {
+                "name": "query_live_grants_gov",
+                "arguments": {"keyword": "software verification", "limit": 3},
+            },
+        },
+        ROOT,
+        grid,
+        live_fetcher=fake_live_fetcher,
+    )
+    sc = live_resp["result"]["structuredContent"]
+    assert sc["count"] == 1
+    assert sc["items"][0]["opp_number"] == "NSF-LIVE-01"
+
+    bad_method = handle_jsonrpc_request(
+        {"jsonrpc": "2.0", "id": 6, "method": "tools/unknown"},
+        ROOT,
+        grid,
+    )
+    assert bad_method["error"]["code"] == -32601
+
 

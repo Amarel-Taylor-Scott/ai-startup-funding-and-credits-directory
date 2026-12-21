@@ -2,7 +2,7 @@
 
 Updated `2026-12-20` (`20` official programs + `31` community-maintained GitHub lists + `34` posted Grants.gov opportunities).
 No fabricated dollar amounts or deadlines: always verify live terms directly on the official page.
-Machine-readable JSON for zero-credential agents: `index.json` | Formula-safe export: `catalog.csv`.
+Machine-readable JSON for zero-credential agents: `index.json` | Formula-safe export: `catalog.csv` | Validator: `python3 scripts/validate_directory.py --root .` | Zero-key stdio MCP server: `python3 scripts/mcp_grants_server.py --root .`.
 
 ## Official Startup Programs, Credits & Non-Dilutive Grants
 | Program | Category | VC-Free? | Terms Checked | Official Link | Notes |

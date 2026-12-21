@@ -15,7 +15,59 @@
       "type": "choice",
       "values": [["=", "+", "-", "@", "\t", "\r"]],
       "active": ["=", "+", "-", "@", "\t", "\r"]
-    }
+    },
+    "allowed_url_schemes": {
+      "type": "choice",
+      "values": [["https"]],
+      "active": ["https"]
+    },
+    "required_index_sections": {
+      "type": "choice",
+      "values": [["official_programs", "community_lists", "posted_federal_grants"]],
+      "active": ["official_programs", "community_lists", "posted_federal_grants"]
+    },
+    "required_program_fields": {
+      "type": "choice",
+      "values": [["name", "category", "url", "verified_date"]],
+      "active": ["name", "category", "url", "verified_date"]
+    },
+    "required_grant_fields": {
+      "type": "choice",
+      "values": [["id", "title", "agency", "status", "url", "verified_date"]],
+      "active": ["id", "title", "agency", "status", "url", "verified_date"]
+    },
+    "required_community_fields": {
+      "type": "choice",
+      "values": [["repo", "url", "stars", "spdx_id"]],
+      "active": ["repo", "url", "stars", "spdx_id"]
+    },
+    "mcp_protocol_version": {
+      "type": "choice",
+      "values": ["2024-11-05"],
+      "active": "2024-11-05"
+    },
+    "mcp_server_name": {
+      "type": "choice",
+      "values": ["ai-startup-funding-and-credits-directory"],
+      "active": "ai-startup-funding-and-credits-directory"
+    },
+    "mcp_server_version": {
+      "type": "choice",
+      "values": ["2.1.0"],
+      "active": "2.1.0"
+    },
+    "mcp_jsonrpc_version": {
+      "type": "choice",
+      "values": ["2.0"],
+      "active": "2.0"
+    },
+    "mcp_default_search_limit": { "type": "integer_range", "low": 1, "active": 10, "high": 50 },
+    "mcp_max_search_limit": { "type": "integer_range", "low": 10, "active": 50, "high": 200 },
+    "mcp_err_parse": { "type": "integer_range", "low": -32700, "active": -32700, "high": -32700 },
+    "mcp_err_invalid_request": { "type": "integer_range", "low": -32600, "active": -32600, "high": -32600 },
+    "mcp_err_method_not_found": { "type": "integer_range", "low": -32601, "active": -32601, "high": -32601 },
+    "mcp_err_invalid_params": { "type": "integer_range", "low": -32602, "active": -32602, "high": -32602 },
+    "mcp_err_internal": { "type": "integer_range", "low": -32603, "active": -32603, "high": -32603 }
   },
   "deny_substrings": ["minecraft", "boiler-room", "repomind", "jobhunter", "issue-triage", "pr-reviewer"],
   "official_programs": [
