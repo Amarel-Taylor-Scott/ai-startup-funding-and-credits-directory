@@ -112,6 +112,11 @@ def build_index(
     }
 
     official = list(grid.get("official_programs", []))
+    checked: List[Dict[str, Any]] = []
+    checked_path = root / "config" / "checked_opportunities.json"
+    if checked_path.is_file():
+        # Rows read by hand on the organiser's own page. This program never changes their dates.
+        checked = [dict(r) for r in json.loads(checked_path.read_text(encoding="utf-8")).get("rows", []) if isinstance(r, dict)]
     repos_map: Dict[str, Dict[str, Any]] = {}
     gh_errors: List[str] = []
     use_gh = gh_fetcher or _fetch_gh
@@ -200,6 +205,8 @@ def build_index(
         "community_lists_count": len(repos),
         "posted_federal_grants_count": len(grants),
         "fetch_errors": errors,
+        "checked_opportunities_count": len(checked),
+        "checked_opportunities": checked,
         "official_programs": official,
         "community_lists": repos,
         "posted_federal_grants": grants,
@@ -276,10 +283,32 @@ def build_index(
     md = [
         "# AI Startup Funding, Cloud Credits, Grants & Free Tiers Directory",
         "",
-        f"Updated `{today}` (`{len(official)}` official programs + `{len(repos)}` community-maintained GitHub lists + `{len(grants)}` posted Grants.gov opportunities).",
+        f"Updated `{today}` (`{len(checked)}` rows read by hand + `{len(official)}` official programs + `{len(repos)}` community-maintained GitHub lists + `{len(grants)}` posted Grants.gov opportunities).",
         "No fabricated dollar amounts or deadlines: always verify live terms directly on the official page.",
         "Machine-readable JSON for zero-credential agents: `index.json` | Formula-safe export: `catalog.csv`.",
         "",
+    ]
+    if checked:
+        days = sorted({str(r.get("checked_on") or "") for r in checked})
+        md += [
+            "## Read by hand: sums, closing dates and AI rules",
+            f"`{len(checked)}` rows. Each one was read on the organiser's own page on the day in its last column (all of them on {', '.join(f'`{d}`' for d in days)}). The daily program does not touch these rows or their dates: a row is as old as its date says. Open the link before you rely on it.",
+            "The AI rule says whether the organiser allows AI help in the application or entry, in the organiser's words where they are quoted.",
+            "",
+        ]
+        kinds: List[str] = []
+        for r in checked:
+            if str(r.get("what")) not in kinds:
+                kinds.append(str(r.get("what")))
+        for kind in kinds:
+            md += [f"### {kind.capitalize()}", "| Name | Sum | Closes | AI rule | Checked |", "| :--- | :--- | :--- | :--- | :--- |"]
+            for r in checked:
+                if str(r.get("what")) != kind:
+                    continue
+                cell = lambda key: str(r.get(key) or "").replace("|", "/")
+                md.append(f"| [{cell('name')}]({r.get('link')}) | {cell('sum')} | {cell('closes')} | {cell('ai_rule')} | `{cell('checked_on')}` |")
+            md.append("")
+    md += [
         "## Official Startup Programs, Credits & Non-Dilutive Grants",
         "| Program | Category | VC-Free? | Terms Checked | Official Link | Notes |",
         "| :--- | :--- | :---: | :--- | :--- | :--- |",

@@ -1,12 +1,501 @@
 {
   "schema_id": "universal.public_funding_credits_index.v2",
   "repo": "Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory",
-  "updated_at": "2026-12-31T14:56:31.743402+00:00",
+  "updated_at": "2026-12-31T20:23:39.521246+00:00",
   "disclaimer": "Verify live eligibility, credit caps, and deadlines on each official program page.",
   "official_programs_count": 20,
   "community_lists_count": 31,
   "posted_federal_grants_count": 34,
   "fetch_errors": [],
+  "checked_opportunities_count": 54,
+  "checked_opportunities": [
+    {
+      "name": "BlueDot Rapid Grants",
+      "what": "grant or fellowship",
+      "sum": "Up to $20,000",
+      "closes": "No date on the page",
+      "link": "https://bluedot.org/grants/rapid",
+      "ai_rule": "Forbidden (form read 2026-12-31): Do not use AI to write or polish your answers.\" Brainstorming with AI is fine\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Cosmos Institute grants",
+      "what": "grant or fellowship",
+      "sum": "$1,000 to $10,000 typical",
+      "closes": "\"Latest round closed on Sunday July 26th, 2026\"; interest form for later rounds",
+      "link": "https://www.cosmos-institute.org/grants",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "EA Funds Transformative AI Fund",
+      "what": "grant or fellowship",
+      "sum": "$1,000 to $500,000",
+      "closes": "Rolling (\"Always open to applications\")",
+      "link": "https://funds.effectivealtruism.org/apply-for-funding",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Echoing Green Talent Platform",
+      "what": "grant or fellowship",
+      "sum": "Fellowship $100,000 over 18 months; for a for-profit it is a grant that must be paid back",
+      "closes": "Request by 2027-03-31 for the first intake in April 2027; next July and October 2027",
+      "link": "https://echoinggreen.org/fellowship/apply/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Emergent Ventures (Mercatus)",
+      "what": "grant or fellowship",
+      "sum": "Not stated on the page",
+      "closes": "No date stated",
+      "link": "https://www.mercatus.org/emergent-ventures",
+      "ai_rule": "\"no longer accepts AI-written applications\"; rejected if AI did more than proofreading",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "FLOSS/fund",
+      "what": "grant or fellowship",
+      "sum": "Up to $1 million a year over all projects",
+      "closes": "Not stated; two rounds in 2025",
+      "link": "https://floss.fund/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Foresight Fellowship",
+      "what": "grant or fellowship",
+      "sum": "No money. Network, mentors, paid travel to one workshop and one conference",
+      "closes": "\"Apply for the 2028 cohort\"; no date on the page",
+      "link": "https://foresight.org/fellowship/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Foresight grants: AI for Science and Safety Nodes",
+      "what": "grant or fellowship",
+      "sum": "Not stated",
+      "closes": "Not stated",
+      "link": "https://foresight.org/grants/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "GitHub Secure Open Source Fund",
+      "what": "grant or fellowship",
+      "sum": "$10,000 per project in three parts, plus $10,000 Azure credits",
+      "closes": "No date stated",
+      "link": "https://github.com/open-source/github-secure-open-source-fund",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Manifund",
+      "what": "grant or fellowship",
+      "sum": "Donations and regrants, no sum stated",
+      "closes": "No round or date on the page",
+      "link": "https://manifund.org/about",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "NLnet Restack and Commons Fund",
+      "what": "grant or fellowship",
+      "sum": "EU funds",
+      "closes": "2027-01-03 12:00 CET",
+      "link": "https://nlnet.nl/propose",
+      "ai_rule": "\"Proposals and projects should be made by humans, not AI\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "NSF CICI 25-531",
+      "what": "grant or fellowship",
+      "sum": "Federal grant",
+      "closes": "2027-01-20",
+      "link": "https://www.grants.gov/search-results-detail/358004",
+      "ai_rule": "Not checked",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "NSF SBIR Project Pitch",
+      "what": "grant or fellowship",
+      "sum": "Up to $2 million over all phases, no equity (page). Phase 1 amount not on the pages read",
+      "closes": "Pitch: no date stated. Full proposal 2027-03-04, then first Wednesday of July and November",
+      "link": "https://seedfund.nsf.gov/apply/project-pitch-information/",
+      "ai_rule": "Not stated on the pages read",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "O'Shaughnessy Fellowships",
+      "what": "grant or fellowship",
+      "sum": "$10,000 to $100,000",
+      "closes": "2027-02-15, no zone",
+      "link": "https://osvfellowship.com",
+      "ai_rule": "AI only \"to sharpen answers you wrote yourself\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Preference Model Research Fellow",
+      "what": "grant or fellowship",
+      "sum": "$15,400 a month, compute up to $10,000 a month, onsite San Francisco",
+      "closes": "Not stated in the posting",
+      "link": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4",
+      "ai_rule": "Ideas and first draft must be the applicant's own; AI only for spelling and clarity",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Sampura RFP: datasets that test AI judges",
+      "what": "grant or fellowship",
+      "sum": "$500,000 pool, up to $100,000 a project",
+      "closes": "2027-01-11 23:59 GMT",
+      "link": "https://sampura.org/leaderboard",
+      "ai_rule": "Allowed: \"Yes, you can use AI tools for drafting, engineering and data generation.\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Sampura stream inside MATS",
+      "what": "grant or fellowship",
+      "sum": "Paid through MATS; sum not read",
+      "closes": "2027-01-10 (not confirmed)",
+      "link": "https://www.matsprogram.org/apply",
+      "ai_rule": "Follows the MATS rule; not read",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "SPAR Spring 2027",
+      "what": "grant or fellowship",
+      "sum": "None, expenses only",
+      "closes": "2027-01-13 end of day Anywhere on Earth (2027-01-14 12:00 UTC)",
+      "link": "https://sparai.org/",
+      "ai_rule": "Forbidden: answers \"without AI writing, rewriting, or polishing\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Survival and Flourishing Fund",
+      "what": "grant or fellowship",
+      "sum": "Not stated",
+      "closes": "No 2027 round on the page; rolling review by \"Speculators\" mentioned",
+      "link": "https://survivalandflourishing.fund/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "UK AISI Alignment Project",
+      "what": "grant or fellowship",
+      "sum": "Up to 1 million pounds",
+      "closes": "\"currently closed\"",
+      "link": "https://alignmentproject.aisi.gov.uk/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "AI & Social Science Prediction League (The Agency Fund, on DrivenData)",
+      "what": "prize or contest",
+      "sum": "$500,000. In each of two divisions: $80,000 / $50,000 / $40,000 / $30,000 / $20,000, plus $10,000 per round",
+      "closes": "First lock 2027-03-01; rounds to November 2027; ends by 2028-03-01 (hour not read)",
+      "link": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "ai_rule": "Open division: \"Any method is allowed, including commercial model APIs\". AI coding help allowed",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "AI Browser Game Jam 6 (itch.io)",
+      "what": "prize or contest",
+      "sum": "5 x $100",
+      "closes": "2027-01-04 04:00 UTC (zone as shown by itch)",
+      "link": "https://itch.io/jam/ai-jam-6",
+      "ai_rule": "AI required: most of the game must be AI-made",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "AI for Good Film Festival 2027 (ITU)",
+      "what": "prize or contest",
+      "sum": "No cash. Finalists get a speaker pass for the summit in Geneva; trophy",
+      "closes": "2027-05-01 23:59 CEST",
+      "link": "https://aiforgood.itu.int/ai-for-good-film-festival/",
+      "ai_rule": "AI must be a core part; film need not be fully AI-generated; AI use must be made clear",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Apart Research x UK AISI: Characterizing Capability Progress Hackathon",
+      "what": "prize or contest",
+      "sum": "Cash prizes \"To be announced\"",
+      "closes": "2027-01-17 23:59 Anywhere on Earth",
+      "link": "https://apartresearch.com/sprints/capability-progress-2027",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "ARC Prize 2027",
+      "what": "prize or contest",
+      "sum": "Not stated",
+      "closes": "\"ARC Prize 2026 has finished\"; 2027 not announced",
+      "link": "https://arcprize.org/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Brackeys Game Jam 2027.1 (itch.io)",
+      "what": "prize or contest",
+      "sum": "None stated",
+      "closes": "2027-02-21 11:00 UTC (zone as shown by itch)",
+      "link": "https://itch.io/jam/brackeys-17",
+      "ai_rule": "Not stated yet (rules appear a month before)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Chroma Awards season 2, game categories",
+      "what": "prize or contest",
+      "sum": "Pool $450,000+; game division $20,500; one game category $2,000 / $1,000 / $500; extra tool prizes",
+      "closes": "\"open until January 7th, 2027\"; hour and zone not on the page",
+      "link": "https://www.chromaawards.com/",
+      "ai_rule": "No AI requirement stated for the game category; tools used are tagged with proof for tool prizes",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "DEV New Year Challenge",
+      "what": "prize or contest",
+      "sum": "10 x $100",
+      "closes": "2027-01-17 23:59 PST",
+      "link": "https://dev.to/challenges/new-year-2026-12-30",
+      "ai_rule": "\"Use of AI is allowed as long as all other rules are followed.\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Gamedev.js Jam 2027",
+      "what": "prize or contest",
+      "sum": "Not stated yet",
+      "closes": "2027-04-26 15:00 UTC",
+      "link": "https://gamedevjs.com/jam/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Gaming Like It's 1931 (itch.io)",
+      "what": "prize or contest",
+      "sum": "Awards in 6 categories, no money stated",
+      "closes": "2027-02-01 07:59:59 UTC",
+      "link": "https://itch.io/jam/gaming-like-its-1931",
+      "ai_rule": "Any tools; itch asks to tag AI use; organisers are cool on AI",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Google PLE on Kaggle",
+      "what": "prize or contest",
+      "sum": "$250,000 / $100,000 / $50,000",
+      "closes": "2027-01-05 23:59 UTC",
+      "link": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "ai_rule": "AI tools allowed; harness must call a google-cloud model; name the local model and judge in the writeup",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Kaggle: Generalist Gaming Agent (Princeton)",
+      "what": "prize or contest",
+      "sum": "$50,000: $16,000 / $12,000 / $9,000 / $7,000 / $6,000",
+      "closes": "2027-03-01 23:59 UTC",
+      "link": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+      "ai_rule": "Not limited in the parts read",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Kaggle: Google verifiable quantum circuit compilation",
+      "what": "prize or contest",
+      "sum": "$150,000: $50,000 / $25,000 / $10,000 / 3 x $5,000, plus $50,000 extra prizes (single task $30,000)",
+      "closes": "Entry 2027-01-13, final 2027-01-20 23:59 UTC",
+      "link": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+      "ai_rule": "Allowed and expected: \"you will use AI coding agents\"",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Kaggle: NFL Big Data Bowl 2027",
+      "what": "prize or contest",
+      "sum": "$100,000; open track 3 x $10,000 and 3 x $5,000",
+      "closes": "2027-01-06 23:59 UTC",
+      "link": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+      "ai_rule": "Not stated in the parts read",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "NASA Data to Discovery (on DrivenData)",
+      "what": "prize or contest",
+      "sum": "$380,000; phase 1 up to 10 x at least $15,000",
+      "closes": "2027-02-23 23:59 UTC (draft 2027-01-11)",
+      "link": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "ai_rule": "Not stated for the proposal",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Public Domain Day 2027 Game Jam (itch.io)",
+      "what": "prize or contest",
+      "sum": "None, unranked",
+      "closes": "2027-01-31 15:00 UTC",
+      "link": "https://itch.io/jam/public-domain-day-2027",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Runway AI Festival 2027, film",
+      "what": "prize or contest",
+      "sum": "$50,000 / $25,000 / $10,000 / 2 x $5,000 / 5 x $1,000 plus Runway credits",
+      "closes": "2027-04-05 12:00 ET",
+      "link": "https://aif.runwayml.com/",
+      "ai_rule": "Film must include AI-generated video \"similar to Runway's Gen-4.5\"; describe the AI techniques used",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Slapjam monthly AI game jam (itch.io)",
+      "what": "prize or contest",
+      "sum": "$500 pool: $150 / $100 / $60 / $40 / $25, theme $125",
+      "closes": "2026-12-31 15:00 UTC (number 4 is over; next month not stated)",
+      "link": "https://itch.io/jam/slapjam-ai-4",
+      "ai_rule": "AI use required",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Tripothon S1.5 Game Jam: Chapter Zero (Tripo AI)",
+      "what": "prize or contest",
+      "sum": "Global $10,000 / $8,000 / $5,000; four tracks each $2,000 / $1,800 / $1,500; up to 20 x $1,000; Best Solo Developer $2,000; six special awards $1,000 each",
+      "closes": "2027-01-31 15:59:59 UTC (page also says 7:59 a.m. PST, the same moment)",
+      "link": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+      "ai_rule": "AI is required: must use Tripo Studio or the Tripo API and show proof. Other AI tools allowed. AI tools and reused content must be named in the devlog",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Ultimate AI Game Hackathon (Starfield Labs, formerly lablab.ai)",
+      "what": "prize or contest",
+      "sum": "Goods: PS5 Pro and GTA VI. No cash",
+      "closes": "2027-01-31",
+      "link": "https://starfieldlabs.ai/ai-hackathons",
+      "ai_rule": "Not read",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "AWS Activate Founders",
+      "what": "credits",
+      "sum": "$1,000 credits to start, up to $5,000; up to $200,000 only with an Activate Provider Org ID",
+      "closes": "Rolling",
+      "link": "https://aws.amazon.com/startups/credits",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Cloudflare for Startups, tier 3",
+      "what": "credits",
+      "sum": "$10,000 credits for one year (tier 3, bootstrapped, under $1M raised)",
+      "closes": "Rolling; answer within about two weeks",
+      "link": "https://www.cloudflare.com/forstartups/",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Google Cloud for Startups, Start tier",
+      "what": "credits",
+      "sum": "Start tier $2,000; up to $350,000 only with funding from a known investor",
+      "closes": "Rolling",
+      "link": "https://cloud.google.com/startup",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Microsoft for Startups",
+      "what": "credits",
+      "sum": "\"up to $5,000\" after business verification; \"up to $150,000\" over time with Azure use",
+      "closes": "Rolling",
+      "link": "https://www.microsoft.com/en-us/startups",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "NVIDIA Inception",
+      "what": "credits",
+      "sum": "Free; cloud credits \"from NVIDIA and partners\", amounts not stated",
+      "closes": "No deadlines or cohorts",
+      "link": "https://www.nvidia.com/en-us/startups/",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "PostHog for Startups",
+      "what": "credits",
+      "sum": "$50,000 PostHog credits for 12 months (not cash)",
+      "closes": "Rolling",
+      "link": "https://posthog.com/startups",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "a16z speedrun",
+      "what": "investment for equity",
+      "sum": "\"up to $1M\"",
+      "closes": "No cohort or date on the page",
+      "link": "https://speedrun.a16z.com/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "AI Grant",
+      "what": "investment for equity",
+      "sum": "$250,000 on an uncapped SAFE plus credits",
+      "closes": "\"Applications for Batch 4 are closed.\"",
+      "link": "https://aigrant.com/",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Betaworks AI Camp: Agent Systems",
+      "what": "investment for equity",
+      "sum": "Terms not stated",
+      "closes": "\"Deadline Extended!\", no date on the page",
+      "link": "https://www.betaworks.com/camp",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Y Combinator Spring 2027",
+      "what": "investment for equity",
+      "sum": "Terms not on this page (investment for equity)",
+      "closes": "2027-02-22 20:00 PT; answer by 2027-03-12",
+      "link": "https://www.ycombinator.com/apply",
+      "ai_rule": "Not stated",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "GitHub Sponsors (route)",
+      "what": "a way to earn, not a grant",
+      "sum": "What sponsors give. No fee from personal accounts; up to 6% from organisation accounts",
+      "closes": "No date",
+      "link": "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "itch.io sales and donations (route)",
+      "what": "a way to earn, not a grant",
+      "sum": "Sales minus a share the seller chooses (default 10%) and about 2.9% plus $0.30 per payment; payout from $5",
+      "closes": "No date",
+      "link": "https://itch.io/docs/creators/payments",
+      "ai_rule": "Not relevant (no written application to judge)",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Patreon (route)",
+      "what": "a way to earn, not a grant",
+      "sum": "What members pay minus 10% and payment costs",
+      "closes": "No date",
+      "link": "https://www.patreon.com/pricing",
+      "ai_rule": "Not stated on the page",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "name": "Steam Next Fest June 2027 (a route, not money)",
+      "what": "a way to earn, not a grant",
+      "sum": "None. Wishlists",
+      "closes": "Register by 2027-04-25 23:59 PDT; demo by 2027-05-10; all items 2027-05-24; fest 2027-06-14 to 06-21 10:00 PDT",
+      "link": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027",
+      "ai_rule": "Not stated on this page",
+      "checked_on": "2026-12-31"
+    }
+  ],
   "official_programs": [
     {
       "name": "Cloudflare for Startups",
@@ -213,7 +702,7 @@
     {
       "repo": "ripienaar/free-for-dev",
       "url": "https://github.com/ripienaar/free-for-dev",
-      "stars": 146758,
+      "stars": 146770,
       "spdx_id": "unknown",
       "pushed_at": "2026-12-30",
       "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
@@ -223,7 +712,7 @@
     {
       "repo": "unclecode/crawl4ai",
       "url": "https://github.com/unclecode/crawl4ai",
-      "stars": 89632,
+      "stars": 89638,
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-25",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe",
@@ -233,7 +722,7 @@
     {
       "repo": "mnfst/awesome-free-llm-apis",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "stars": 16118,
+      "stars": 16132,
       "spdx_id": "CC0-1.0",
       "pushed_at": "2026-12-31",
       "description": "List of Permanent Free LLM APIs  (API Keys)",
@@ -243,7 +732,7 @@
     {
       "repo": "is-a-dev/register",
       "url": "https://github.com/is-a-dev/register",
-      "stars": 12281,
+      "stars": 12283,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-30",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
@@ -253,7 +742,7 @@
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "stars": 7154,
+      "stars": 7160,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-31",
       "description": "250+ free LLM APIs & free API keys from 21 providers - synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, ",
@@ -263,7 +752,7 @@
     {
       "repo": "Arthur-Ficial/apfel",
       "url": "https://github.com/Arthur-Ficial/apfel",
-      "stars": 6684,
+      "stars": 6685,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-28",
       "description": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat - all on-device via Apple Intelligence. No API keys, no cloud, no downloads.",
@@ -283,7 +772,7 @@
     {
       "repo": "strelov1/freehire",
       "url": "https://github.com/strelov1/freehire",
-      "stars": 4320,
+      "stars": 4330,
       "spdx_id": "MIT",
       "pushed_at": "2026-12-31",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
@@ -293,7 +782,7 @@
     {
       "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
       "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
-      "stars": 3633,
+      "stars": 3634,
       "spdx_id": "unknown",
       "pushed_at": "2026-12-31",
       "description": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to ",
@@ -303,7 +792,7 @@
     {
       "repo": "intentfreedomain/FreeDomain",
       "url": "https://github.com/intentfreedomain/FreeDomain",
-      "stars": 3295,
+      "stars": 3299,
       "spdx_id": "MIT",
       "pushed_at": "2026-11-12",
       "description": "A Free Domain For Everyone.",
@@ -393,7 +882,7 @@
     {
       "repo": "Bingeljell/image-to-3dlab",
       "url": "https://github.com/Bingeljell/image-to-3dlab",
-      "stars": 1604,
+      "stars": 1608,
       "spdx_id": "Apache-2.0",
       "pushed_at": "2026-12-30",
       "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture \u2192 textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Huny",
@@ -403,7 +892,7 @@
     {
       "repo": "lucas-martinic/polyfork-catalog",
       "url": "https://github.com/lucas-martinic/polyfork-catalog",
-      "stars": 1234,
+      "stars": 1235,
       "spdx_id": "unknown",
       "pushed_at": "2026-12-31",
       "description": "Free low-poly 3D models for three.js and the web: 5,439 GLB models and 63 themed kits, CC BY 4.0. The public index of polyfork.dev.",
@@ -435,7 +924,7 @@
       "url": "https://github.com/doanbactam/awesome-builder-programs",
       "stars": 175,
       "spdx_id": "unknown",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
       "verified_date": "2026-12-31",
       "stale_preserved": false

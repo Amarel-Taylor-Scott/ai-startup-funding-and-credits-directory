@@ -1,8 +1,86 @@
 # AI Startup Funding, Cloud Credits, Grants & Free Tiers Directory
 
-Updated `2026-12-31` (`20` official programs + `31` community-maintained GitHub lists + `34` posted Grants.gov opportunities).
+Updated `2026-12-31` (`54` rows read by hand + `20` official programs + `31` community-maintained GitHub lists + `34` posted Grants.gov opportunities).
 No fabricated dollar amounts or deadlines: always verify live terms directly on the official page.
 Machine-readable JSON for zero-credential agents: `index.json` | Formula-safe export: `catalog.csv`.
+
+## Read by hand: sums, closing dates and AI rules
+`54` rows. Each one was read on the organiser's own page on the day in its last column (all of them on `2026-12-31`). The daily program does not touch these rows or their dates: a row is as old as its date says. Open the link before you rely on it.
+The AI rule says whether the organiser allows AI help in the application or entry, in the organiser's words where they are quoted.
+
+### Grant or fellowship
+| Name | Sum | Closes | AI rule | Checked |
+| :--- | :--- | :--- | :--- | :--- |
+| [BlueDot Rapid Grants](https://bluedot.org/grants/rapid) | Up to $20,000 | No date on the page | Forbidden (form read 2026-12-31): Do not use AI to write or polish your answers." Brainstorming with AI is fine" | `2026-12-31` |
+| [Cosmos Institute grants](https://www.cosmos-institute.org/grants) | $1,000 to $10,000 typical | "Latest round closed on Sunday July 26th, 2026"; interest form for later rounds | Not stated | `2026-12-31` |
+| [EA Funds Transformative AI Fund](https://funds.effectivealtruism.org/apply-for-funding) | $1,000 to $500,000 | Rolling ("Always open to applications") | Not stated | `2026-12-31` |
+| [Echoing Green Talent Platform](https://echoinggreen.org/fellowship/apply/) | Fellowship $100,000 over 18 months; for a for-profit it is a grant that must be paid back | Request by 2027-03-31 for the first intake in April 2027; next July and October 2027 | Not stated | `2026-12-31` |
+| [Emergent Ventures (Mercatus)](https://www.mercatus.org/emergent-ventures) | Not stated on the page | No date stated | "no longer accepts AI-written applications"; rejected if AI did more than proofreading | `2026-12-31` |
+| [FLOSS/fund](https://floss.fund/) | Up to $1 million a year over all projects | Not stated; two rounds in 2025 | Not stated | `2026-12-31` |
+| [Foresight Fellowship](https://foresight.org/fellowship/) | No money. Network, mentors, paid travel to one workshop and one conference | "Apply for the 2028 cohort"; no date on the page | Not stated | `2026-12-31` |
+| [Foresight grants: AI for Science and Safety Nodes](https://foresight.org/grants/) | Not stated | Not stated | Not stated | `2026-12-31` |
+| [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) | $10,000 per project in three parts, plus $10,000 Azure credits | No date stated | Not stated | `2026-12-31` |
+| [Manifund](https://manifund.org/about) | Donations and regrants, no sum stated | No round or date on the page | Not stated | `2026-12-31` |
+| [NLnet Restack and Commons Fund](https://nlnet.nl/propose) | EU funds | 2027-01-03 12:00 CET | "Proposals and projects should be made by humans, not AI" | `2026-12-31` |
+| [NSF CICI 25-531](https://www.grants.gov/search-results-detail/358004) | Federal grant | 2027-01-20 | Not checked | `2026-12-31` |
+| [NSF SBIR Project Pitch](https://seedfund.nsf.gov/apply/project-pitch-information/) | Up to $2 million over all phases, no equity (page). Phase 1 amount not on the pages read | Pitch: no date stated. Full proposal 2027-03-04, then first Wednesday of July and November | Not stated on the pages read | `2026-12-31` |
+| [O'Shaughnessy Fellowships](https://osvfellowship.com) | $10,000 to $100,000 | 2027-02-15, no zone | AI only "to sharpen answers you wrote yourself" | `2026-12-31` |
+| [Preference Model Research Fellow](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4) | $15,400 a month, compute up to $10,000 a month, onsite San Francisco | Not stated in the posting | Ideas and first draft must be the applicant's own; AI only for spelling and clarity | `2026-12-31` |
+| [Sampura RFP: datasets that test AI judges](https://sampura.org/leaderboard) | $500,000 pool, up to $100,000 a project | 2027-01-11 23:59 GMT | Allowed: "Yes, you can use AI tools for drafting, engineering and data generation." | `2026-12-31` |
+| [Sampura stream inside MATS](https://www.matsprogram.org/apply) | Paid through MATS; sum not read | 2027-01-10 (not confirmed) | Follows the MATS rule; not read | `2026-12-31` |
+| [SPAR Spring 2027](https://sparai.org/) | None, expenses only | 2027-01-13 end of day Anywhere on Earth (2027-01-14 12:00 UTC) | Forbidden: answers "without AI writing, rewriting, or polishing" | `2026-12-31` |
+| [Survival and Flourishing Fund](https://survivalandflourishing.fund/) | Not stated | No 2027 round on the page; rolling review by "Speculators" mentioned | Not stated | `2026-12-31` |
+| [UK AISI Alignment Project](https://alignmentproject.aisi.gov.uk/) | Up to 1 million pounds | "currently closed" | Not stated | `2026-12-31` |
+
+### Prize or contest
+| Name | Sum | Closes | AI rule | Checked |
+| :--- | :--- | :--- | :--- | :--- |
+| [AI & Social Science Prediction League (The Agency Fund, on DrivenData)](https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/) | $500,000. In each of two divisions: $80,000 / $50,000 / $40,000 / $30,000 / $20,000, plus $10,000 per round | First lock 2027-03-01; rounds to November 2027; ends by 2028-03-01 (hour not read) | Open division: "Any method is allowed, including commercial model APIs". AI coding help allowed | `2026-12-31` |
+| [AI Browser Game Jam 6 (itch.io)](https://itch.io/jam/ai-jam-6) | 5 x $100 | 2027-01-04 04:00 UTC (zone as shown by itch) | AI required: most of the game must be AI-made | `2026-12-31` |
+| [AI for Good Film Festival 2027 (ITU)](https://aiforgood.itu.int/ai-for-good-film-festival/) | No cash. Finalists get a speaker pass for the summit in Geneva; trophy | 2027-05-01 23:59 CEST | AI must be a core part; film need not be fully AI-generated; AI use must be made clear | `2026-12-31` |
+| [Apart Research x UK AISI: Characterizing Capability Progress Hackathon](https://apartresearch.com/sprints/capability-progress-2027) | Cash prizes "To be announced" | 2027-01-17 23:59 Anywhere on Earth | Not stated | `2026-12-31` |
+| [ARC Prize 2027](https://arcprize.org/) | Not stated | "ARC Prize 2026 has finished"; 2027 not announced | Not stated | `2026-12-31` |
+| [Brackeys Game Jam 2027.1 (itch.io)](https://itch.io/jam/brackeys-17) | None stated | 2027-02-21 11:00 UTC (zone as shown by itch) | Not stated yet (rules appear a month before) | `2026-12-31` |
+| [Chroma Awards season 2, game categories](https://www.chromaawards.com/) | Pool $450,000+; game division $20,500; one game category $2,000 / $1,000 / $500; extra tool prizes | "open until January 7th, 2027"; hour and zone not on the page | No AI requirement stated for the game category; tools used are tagged with proof for tool prizes | `2026-12-31` |
+| [DEV New Year Challenge](https://dev.to/challenges/new-year-2026-12-30) | 10 x $100 | 2027-01-17 23:59 PST | "Use of AI is allowed as long as all other rules are followed." | `2026-12-31` |
+| [Gamedev.js Jam 2027](https://gamedevjs.com/jam/) | Not stated yet | 2027-04-26 15:00 UTC | Not stated | `2026-12-31` |
+| [Gaming Like It's 1931 (itch.io)](https://itch.io/jam/gaming-like-its-1931) | Awards in 6 categories, no money stated | 2027-02-01 07:59:59 UTC | Any tools; itch asks to tag AI use; organisers are cool on AI | `2026-12-31` |
+| [Google PLE on Kaggle](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | $250,000 / $100,000 / $50,000 | 2027-01-05 23:59 UTC | AI tools allowed; harness must call a google-cloud model; name the local model and judge in the writeup | `2026-12-31` |
+| [Kaggle: Generalist Gaming Agent (Princeton)](https://www.kaggle.com/competitions/generalist-gaming-agent) | $50,000: $16,000 / $12,000 / $9,000 / $7,000 / $6,000 | 2027-03-01 23:59 UTC | Not limited in the parts read | `2026-12-31` |
+| [Kaggle: Google verifiable quantum circuit compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | $150,000: $50,000 / $25,000 / $10,000 / 3 x $5,000, plus $50,000 extra prizes (single task $30,000) | Entry 2027-01-13, final 2027-01-20 23:59 UTC | Allowed and expected: "you will use AI coding agents" | `2026-12-31` |
+| [Kaggle: NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | $100,000; open track 3 x $10,000 and 3 x $5,000 | 2027-01-06 23:59 UTC | Not stated in the parts read | `2026-12-31` |
+| [NASA Data to Discovery (on DrivenData)](https://www.drivendata.org/competitions/314/data-to-discovery-propose/) | $380,000; phase 1 up to 10 x at least $15,000 | 2027-02-23 23:59 UTC (draft 2027-01-11) | Not stated for the proposal | `2026-12-31` |
+| [Public Domain Day 2027 Game Jam (itch.io)](https://itch.io/jam/public-domain-day-2027) | None, unranked | 2027-01-31 15:00 UTC | Not stated | `2026-12-31` |
+| [Runway AI Festival 2027, film](https://aif.runwayml.com/) | $50,000 / $25,000 / $10,000 / 2 x $5,000 / 5 x $1,000 plus Runway credits | 2027-04-05 12:00 ET | Film must include AI-generated video "similar to Runway's Gen-4.5"; describe the AI techniques used | `2026-12-31` |
+| [Slapjam monthly AI game jam (itch.io)](https://itch.io/jam/slapjam-ai-4) | $500 pool: $150 / $100 / $60 / $40 / $25, theme $125 | 2026-12-31 15:00 UTC (number 4 is over; next month not stated) | AI use required | `2026-12-31` |
+| [Tripothon S1.5 Game Jam: Chapter Zero (Tripo AI)](https://itch.io/jam/tripo-game-jam-chapter-zero) | Global $10,000 / $8,000 / $5,000; four tracks each $2,000 / $1,800 / $1,500; up to 20 x $1,000; Best Solo Developer $2,000; six special awards $1,000 each | 2027-01-31 15:59:59 UTC (page also says 7:59 a.m. PST, the same moment) | AI is required: must use Tripo Studio or the Tripo API and show proof. Other AI tools allowed. AI tools and reused content must be named in the devlog | `2026-12-31` |
+| [Ultimate AI Game Hackathon (Starfield Labs, formerly lablab.ai)](https://starfieldlabs.ai/ai-hackathons) | Goods: PS5 Pro and GTA VI. No cash | 2027-01-31 | Not read | `2026-12-31` |
+
+### Credits
+| Name | Sum | Closes | AI rule | Checked |
+| :--- | :--- | :--- | :--- | :--- |
+| [AWS Activate Founders](https://aws.amazon.com/startups/credits) | $1,000 credits to start, up to $5,000; up to $200,000 only with an Activate Provider Org ID | Rolling | Not relevant (no written application to judge) | `2026-12-31` |
+| [Cloudflare for Startups, tier 3](https://www.cloudflare.com/forstartups/) | $10,000 credits for one year (tier 3, bootstrapped, under $1M raised) | Rolling; answer within about two weeks | Not relevant (no written application to judge) | `2026-12-31` |
+| [Google Cloud for Startups, Start tier](https://cloud.google.com/startup) | Start tier $2,000; up to $350,000 only with funding from a known investor | Rolling | Not relevant (no written application to judge) | `2026-12-31` |
+| [Microsoft for Startups](https://www.microsoft.com/en-us/startups) | "up to $5,000" after business verification; "up to $150,000" over time with Azure use | Rolling | Not relevant (no written application to judge) | `2026-12-31` |
+| [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) | Free; cloud credits "from NVIDIA and partners", amounts not stated | No deadlines or cohorts | Not relevant (no written application to judge) | `2026-12-31` |
+| [PostHog for Startups](https://posthog.com/startups) | $50,000 PostHog credits for 12 months (not cash) | Rolling | Not relevant (no written application to judge) | `2026-12-31` |
+
+### Investment for equity
+| Name | Sum | Closes | AI rule | Checked |
+| :--- | :--- | :--- | :--- | :--- |
+| [a16z speedrun](https://speedrun.a16z.com/) | "up to $1M" | No cohort or date on the page | Not stated | `2026-12-31` |
+| [AI Grant](https://aigrant.com/) | $250,000 on an uncapped SAFE plus credits | "Applications for Batch 4 are closed." | Not stated | `2026-12-31` |
+| [Betaworks AI Camp: Agent Systems](https://www.betaworks.com/camp) | Terms not stated | "Deadline Extended!", no date on the page | Not stated | `2026-12-31` |
+| [Y Combinator Spring 2027](https://www.ycombinator.com/apply) | Terms not on this page (investment for equity) | 2027-02-22 20:00 PT; answer by 2027-03-12 | Not stated | `2026-12-31` |
+
+### A way to earn, not a grant
+| Name | Sum | Closes | AI rule | Checked |
+| :--- | :--- | :--- | :--- | :--- |
+| [GitHub Sponsors (route)](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors) | What sponsors give. No fee from personal accounts; up to 6% from organisation accounts | No date | Not relevant (no written application to judge) | `2026-12-31` |
+| [itch.io sales and donations (route)](https://itch.io/docs/creators/payments) | Sales minus a share the seller chooses (default 10%) and about 2.9% plus $0.30 per payment; payout from $5 | No date | Not relevant (no written application to judge) | `2026-12-31` |
+| [Patreon (route)](https://www.patreon.com/pricing) | What members pay minus 10% and payment costs | No date | Not stated on the page | `2026-12-31` |
+| [Steam Next Fest June 2027 (a route, not money)](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027) | None. Wishlists | Register by 2027-04-25 23:59 PDT; demo by 2027-05-10; all items 2027-05-24; fest 2027-06-14 to 06-21 10:00 PDT | Not stated on this page | `2026-12-31` |
 
 ## Official Startup Programs, Credits & Non-Dilutive Grants
 | Program | Category | VC-Free? | Terms Checked | Official Link | Notes |
@@ -69,16 +147,16 @@ Machine-readable JSON for zero-credential agents: `index.json` | Formula-safe ex
 ## Top Community Lists & Free-Tier Trackers (Live GitHub API)
 | Repository | Stars | License | Last Push | Description |
 | :--- | ---: | :--- | :--- | :--- |
-| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 146,758 | `unknown` | `2026-12-30` | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 89,632 | `Apache-2.0` | `2026-12-25` | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe |
-| [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 16,118 | `CC0-1.0` | `2026-12-31` | List of Permanent Free LLM APIs  (API Keys) |
-| [is-a-dev/register](https://github.com/is-a-dev/register) | 12,281 | `MIT` | `2026-12-30` | Grab your own sweet-looking '.is-a.dev' subdomain. |
-| [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) | 7,154 | `MIT` | `2026-12-31` | 250+ free LLM APIs & free API keys from 21 providers - synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM,  |
-| [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) | 6,684 | `MIT` | `2026-12-28` | The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat - all on-device via Apple Intelligence. No API keys, no cloud, no downloads. |
+| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 146,770 | `unknown` | `2026-12-30` | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 89,638 | `Apache-2.0` | `2026-12-25` | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe |
+| [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 16,132 | `CC0-1.0` | `2026-12-31` | List of Permanent Free LLM APIs  (API Keys) |
+| [is-a-dev/register](https://github.com/is-a-dev/register) | 12,283 | `MIT` | `2026-12-30` | Grab your own sweet-looking '.is-a.dev' subdomain. |
+| [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) | 7,160 | `MIT` | `2026-12-31` | 250+ free LLM APIs & free API keys from 21 providers - synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM,  |
+| [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) | 6,685 | `MIT` | `2026-12-28` | The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat - all on-device via Apple Intelligence. No API keys, no cloud, no downloads. |
 | [jixserver/free-for-dev](https://github.com/jixserver/free-for-dev) | 5,726 | `unknown` | `2024-08-15` |  A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev  |
-| [strelov1/freehire](https://github.com/strelov1/freehire) | 4,320 | `MIT` | `2026-12-31` | Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. |
-| [Natively-AI-assistant/natively-cluely-ai-assistant](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) | 3,633 | `unknown` | `2026-12-31` | Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to  |
-| [intentfreedomain/FreeDomain](https://github.com/intentfreedomain/FreeDomain) | 3,295 | `MIT` | `2026-11-12` | A Free Domain For Everyone. |
+| [strelov1/freehire](https://github.com/strelov1/freehire) | 4,330 | `MIT` | `2026-12-31` | Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. |
+| [Natively-AI-assistant/natively-cluely-ai-assistant](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) | 3,634 | `unknown` | `2026-12-31` | Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to  |
+| [intentfreedomain/FreeDomain](https://github.com/intentfreedomain/FreeDomain) | 3,299 | `MIT` | `2026-11-12` | A Free Domain For Everyone. |
 | [dakshshah96/awesome-startup-credits](https://github.com/dakshshah96/awesome-startup-credits) | 2,995 | `unknown` | `2024-08-10` | ✨ A collection of awesome companies offering free/discounted plans for eligible startups |
 | [open-domains/register](https://github.com/open-domains/register) | 2,623 | `MIT` | `2026-07-31` | Free subdomains for personal sites, open-source projects, and more. |
 | [theJayTea/WritingTools](https://github.com/theJayTea/WritingTools) | 2,589 | `GPL-3.0` | `2026-08-19` | The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more. |
@@ -87,11 +165,11 @@ Machine-readable JSON for zero-credential agents: `index.json` | Formula-safe ex
 | [travisvn/openai-edge-tts](https://github.com/travisvn/openai-edge-tts) | 2,215 | `GPL-3.0` | `2025-07-01` | Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs |
 | [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) | 1,832 | `MIT` | `2026-12-31` | A huge list of great stuff you can get for free! |
 | [tvvocold/free-for-dev-zh](https://github.com/tvvocold/free-for-dev-zh) | 1,717 | `unknown` | `2024-04-18` | 国内免费开发工具/服务清单 |
-| [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) | 1,604 | `Apache-2.0` | `2026-12-30` | AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Huny |
-| [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) | 1,234 | `unknown` | `2026-12-31` | Free low-poly 3D models for three.js and the web: 5,439 GLB models and 63 themed kits, CC BY 4.0. The public index of polyfork.dev. |
+| [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) | 1,608 | `Apache-2.0` | `2026-12-30` | AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Huny |
+| [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) | 1,235 | `unknown` | `2026-12-31` | Free low-poly 3D models for three.js and the web: 5,439 GLB models and 63 themed kits, CC BY 4.0. The public index of polyfork.dev. |
 | [prakash-chakraborty/free-tshirts-stickers-and-swag-for-developers](https://github.com/prakash-chakraborty/free-tshirts-stickers-and-swag-for-developers) | 1,182 | `MIT` | `2024-07-04` | List of free tshirts, stickers and swags available for developers |
 | [sourcey/startup-credits](https://github.com/sourcey/startup-credits) | 280 | `MIT` | `2026-12-22` | Startup credits, offers and programs on the Sourcey record. Canonical YAML, every entry cited to the company's own page. |
-| [doanbactam/awesome-builder-programs](https://github.com/doanbactam/awesome-builder-programs) | 175 | `unknown` | `2026-12-30` | A curated list of programs, credits, grants, and perks for students, startups, and open-source builders. |
+| [doanbactam/awesome-builder-programs](https://github.com/doanbactam/awesome-builder-programs) | 175 | `unknown` | `2026-12-31` | A curated list of programs, credits, grants, and perks for students, startups, and open-source builders. |
 | [avinash201199/awesome-startup-credits](https://github.com/avinash201199/awesome-startup-credits) | 126 | `MIT` | `2026-10-29` | A curated list of programs offering free credits, perks, and discounts for startups. |
 | [t3-sh/cloudcredits.io](https://github.com/t3-sh/cloudcredits.io) | 94 | `MIT` | `2026-11-14` | Massive community list of free credits and discounts for clouds, SaaS, tools, etc - with zero affiliations or ads. |
 | [wauputr4/bansos](https://github.com/wauputr4/bansos) | 73 | `MIT` | `2026-12-08` | bansos.dev - Promo developer Indonesia: domain gratis, AI credits, cloud credits, hosting free-tier, API credits, database credits, startup credits, diskon tools coding & hosting gratis. Open source. |
